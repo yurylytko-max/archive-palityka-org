@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "research-archive-db",
+      "Group": "Servers",
+      "Host": "research-archive-db-1",
+      "Port": 5432,
+      "MaintenanceDB": "postgres",
+      "Username": "research-archive",
+      "SSLMode": "prefer"
+    }
+  }
+}

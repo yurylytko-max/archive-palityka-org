@@ -1,0 +1,100 @@
+# moved from docker-compose.full.yml
+#
+# Following services are included:
+# - Frontend: Nginx (exposed ports: 40 and 443)
+# - UI application: UWSGI (not exposed)
+# - API application: UWSGI (not exposed)
+# - Cache: Redis (exposed port: 6379)
+# - DB: (PostgresSQL/MySQL) (exposed port: 5432 or 3306)
+# - Message queue: RabbitMQ (exposed ports: 5672, 15672)
+# - Search platform: (OpenSearch) (exposed ports: 9200, 9600)
+#
+services:
+  cache:
+    extends:
+      file: docker-services.yml
+      service: cache
+  db:
+    extends:
+      file: docker-services.yml
+      service: db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+  mq:
+    extends:
+      file: docker-services.yml
+      service: mq
+  search:
+    extends:
+      file: docker-services.yml
+      service: search
+    volumes:
+      - opensearch_data:/usr/share/opensearch/data
+  # Frontend
+  frontend:
+    extends:
+      file: docker-services.yml
+      service: frontend
+    volumes:
+      - static_data:/opt/invenio/var/instance/static
+    depends_on:
+      - web-ui
+      - web-api
+    ports:
+      - "${DOCKER_SERVICES_IP_BIND:-127.0.0.1}:80:80"
+      - "${DOCKER_SERVICES_IP_BIND:-127.0.0.1}:443:443"
+  # UI Application
+  web-ui:
+    extends:
+      file: docker-services.yml
+      service: app
+    command: ["uwsgi /opt/invenio/var/instance/uwsgi_ui.ini"]
+    image: research-archive:latest
+    ports:
+      - "${DOCKER_SERVICES_IP_BIND:-127.0.0.1}:5000:5000"
+    volumes:
+      - static_data:/opt/invenio/var/instance/static
+
+  # API Rest Application
+  web-api:
+    extends:
+      file: docker-services.yml
+      service: app
+    command: ["uwsgi /opt/invenio/var/instance/uwsgi_rest.ini"]
+    image: research-archive:latest
+    ports:
+      - "${DOCKER_SERVICES_IP_BIND:-127.0.0.1}:5001:5000"
+
+  # Worker
+  worker:
+    extends:
+      file: docker-services.yml
+      service: app
+    command: ["celery -A invenio_app.celery worker --beat --loglevel=INFO"]
+    image: research-archive:latest
+    depends_on:
+      search:
+        condition: service_started
+      cache:
+        condition: service_started
+      db:
+        condition: service_started
+      mq:
+        condition: service_started
+
+  # Jobs scheduler
+  scheduler:
+    extends:
+      file: docker-services.yml
+      service: app
+    command: ["celery -A invenio_app.celery beat --scheduler invenio_jobs.services.scheduler:RunScheduler --loglevel=INFO"]
+    image: research-archive:latest
+    depends_on:
+      mq:
+        condition: service_started
+      db:
+        condition: service_started
+volumes:
+  static_data:
+  postgres_data:
+  opensearch_data:
