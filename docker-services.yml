@@ -26,16 +26,14 @@ services:
     env_file:
       - .env
     ports:
-      - "${DOCKER_SERVICES_IP_BIND:-127.0.0.1}:80:80"
-      - "${DOCKER_SERVICES_IP_BIND:-127.0.0.1}:443:443"
+      - "8888:80"
+      - "8443:443"
   cache:
     image: redis:7
     restart: "unless-stopped"
     read_only: true
     env_file:
       - .env
-    ports:
-      - "${DOCKER_SERVICES_IP_BIND:-127.0.0.1}:6379:6379"
   db:
     image: postgres:14.13
     restart: "unless-stopped"

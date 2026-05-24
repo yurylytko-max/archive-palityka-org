@@ -32,3 +32,32 @@ the [InvenioRDM Documentation](https://inveniordm.docs.cern.ch/).
 * [Customize UI and etc.](https://inveniordm.docs.cern.ch/operate/customize/look-and-feel/) - but check actual sources, some var names differ
 * [invenio command reference](https://inveniordm.docs.cern.ch/reference/cli_invenio/)
 * [Sources](https://github.com/inveniosoftware/invenio-app-rdm/tree/master) + other repos from this organization
+
+## Fresh setup
+
+```
+# git clone repo ...
+
+cp .env.example .env
+vim .env
+
+docker compose up --build  -d
+docker compose exec web-api invenio db init
+docker compose exec web-api invenio db create
+docker compose exec web-api invenio index init
+
+docker compose exec web-api invenio roles create admin
+docker compose exec web-api invenio access allow superuser-access role admin
+
+docker compose exec web-api invenio rdm-records custom-fields init
+docker compose exec web-api invenio rdm-records fixtures
+docker compose exec web-api invenio rdm fixtures
+
+docker compose exec web-api invenio users create <admin@gmail.com> --password <password> --active -c
+docker compose exec web-api invenio roles add <admin@gmail.com> admin
+
+docker compose exec web-api invenio files location r2default s3://archive-ubuntu --default
+
+docker compose exec web-api invenio rdm-records rebuild-index
+docker compose exec web-api invenio rdm rebuild-all-indices
+```

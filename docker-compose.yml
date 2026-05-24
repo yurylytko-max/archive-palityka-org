@@ -4,7 +4,7 @@
 # - Frontend: Nginx (exposed ports: 40 and 443)
 # - UI application: UWSGI (not exposed)
 # - API application: UWSGI (not exposed)
-# - Cache: Redis (exposed port: 6379)
+# - Cache: Redis (port not exposed)
 # - DB: (PostgresSQL/MySQL) (exposed port: 5432 or 3306)
 # - Message queue: RabbitMQ (exposed ports: 5672, 15672)
 # - Search platform: (OpenSearch) (exposed ports: 9200, 9600)
@@ -40,9 +40,6 @@ services:
     depends_on:
       - web-ui
       - web-api
-    ports:
-      - "${DOCKER_SERVICES_IP_BIND:-127.0.0.1}:80:80"
-      - "${DOCKER_SERVICES_IP_BIND:-127.0.0.1}:443:443"
   # UI Application
   web-ui:
     extends:
