@@ -1,8 +1,13 @@
 # Research Archive - palityka.org
 
-Welcome to your InvenioRDM instance.
+## Заметки по UX
 
-## Overview
+* переключатель языка находится в самом низу страницы в футере, не в настройках
+* по умолчанию комьюнити создаются с политикой "публикации только через ревью" - стоит отключать сразу же в настройках комьюнити
+* надо отключать емаил-рассылку глобально перед массовым импортом записей. делается через .env, INVENIO_MAIL_SUPPRESS_SEND=True. eмаил-уведомления включены у всех пользователей по умолчанию. новая публикация в пользовательском комьюнити = уведомление
+* по умолчанию все пользователи создаются СКРЫТЫМИ, чтобы админы смогли добавлять людей в комьюнити, надо после регистрации зайти к себе в настройки профиля и сделать себя видимым
+
+## Repo overview
 
 | Name | Description |
 |---|---|
@@ -60,4 +65,21 @@ docker compose exec web-api invenio files location r2default s3://archive-ubuntu
 
 docker compose exec web-api invenio rdm-records rebuild-index
 docker compose exec web-api invenio rdm rebuild-all-indices
+```
+
+если поменялись исходники,
+```
+docker compose up -d --build web-ui  web-api
+docker compose restart frontend
+```
+
+если поменялся .env,
+```
+docker compose up -d
+docker compose restart frontend
+```
+
+если 502,
+```
+docker compose restart frontend
 ```
