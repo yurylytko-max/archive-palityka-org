@@ -46,6 +46,12 @@ services:
       file: docker-services.yml
       service: app
     command: ["uwsgi /opt/invenio/var/instance/uwsgi_ui.ini"]
+    #??? static might be overridden
+    #command:
+    #  - |
+    #    cp -r /opt/invenio/src/static/. /opt/invenio/var/instance/static/ && \
+    #    invenio collect --verbose && \
+    #    exec uwsgi /opt/invenio/var/instance/uwsgi_ui.ini
     image: research-archive:latest
     ports:
       - "${DOCKER_SERVICES_IP_BIND:-127.0.0.1}:5000:5000"
