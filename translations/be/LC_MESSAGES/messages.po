@@ -8,13 +8,12 @@
 # Tibor Simko <tibor.simko@cern.ch>, 2016
 # Anna Sakoyan, 2025
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: invenio-access 2.0.0\n"
 "Report-Msgid-Bugs-To: info@inveniosoftware.org\n"
 "POT-Creation-Date: 2024-08-06 08:44+0000\n"
-"PO-Revision-Date: 2016-08-18 12:08+0000\n"
+"PO-Revision-Date: 2026-06-23 13:43+0000\n"
 "Last-Translator: Antigravity AI (https://github.com/google-deepmind)\n"
 "Language-Team: Belarusian (https://app.transifex.com/inveniosoftware/teams/23537/be/)\n"
 "Language: be\n"
@@ -64,11 +63,11 @@ msgstr "Доступ: сістэмныя ролі"
 
 #: invenio_accounts/admin.py:55
 msgid "Send User Notification"
-msgstr ""
+msgstr "Адправіць апавяшчэнне карыстальніка"
 
 #: invenio_accounts/admin.py:56
 msgid "Send the new user an email about their account."
-msgstr ""
+msgstr "Адпраўце новаму карыстальніку ліст аб яго ўліковым запісе."
 
 #: invenio_accounts/admin.py:78
 msgid "Inactivate"
@@ -104,43 +103,43 @@ msgstr "Не ўдалося актываваць карыстальнікаў."
 
 #: invenio_accounts/admin.py:165
 msgid "Session ID"
-msgstr ""
+msgstr "Ідэнтыфікатар сеансу"
 
 #: invenio_accounts/admin.py:178 invenio_accounts/admin.py:192
 msgid "You could not remove your current session"
-msgstr ""
+msgstr "Вы не змаглі выдаліць бягучы сеанс"
 
 #: invenio_accounts/admin.py:185
 msgid "Delete selected sessions"
-msgstr ""
+msgstr "Выдаліць выбраныя сеансы"
 
 #: invenio_accounts/admin.py:186
 msgid "Are you sure you want to delete selected sessions?"
-msgstr ""
+msgstr "Вы ўпэўнены, што хочаце выдаліць выбраныя сеансы?"
 
 #: invenio_accounts/admin.py:249
 msgid "Linked account identities"
-msgstr ""
+msgstr "Ідэнтычнасці звязаных уліковых запісаў"
 
 #: invenio_accounts/config.py:205
 msgid "Local login is disabled."
-msgstr ""
+msgstr "Лакальны ўваход адключаны."
 
 #: invenio_accounts/config.py:208
 msgid "Registration is disabled."
-msgstr ""
+msgstr "Рэгістрацыя адключана."
 
 #: invenio_accounts/config.py:211
 msgid "Password change is disabled."
-msgstr ""
+msgstr "Змена пароля адключана."
 
 #: invenio_accounts/config.py:215
 msgid "Password recovery is disabled."
-msgstr ""
+msgstr "Аднаўленне пароля адключана."
 
 #: invenio_accounts/config.py:220
 msgid "Password reset is disabled."
-msgstr ""
+msgstr "Скід пароля адключаны."
 
 #: invenio_accounts/config.py:334
 msgid ""
@@ -171,7 +170,7 @@ msgstr "Дамен электроннай пошты заблакаваны."
 
 #: invenio_accounts/profiles/schemas.py:21
 msgid "Value must be either 'public' or 'restricted'."
-msgstr ""
+msgstr "Значэнне павінна быць альбо \"публічным\", альбо \"абмежаваным\"."
 
 #: invenio_accounts/profiles/schemas.py:31
 msgid "Value must be a valid locale."
@@ -363,12 +362,12 @@ msgstr "Адправіць"
 #: invenio_accounts/views/security.py:65
 #, python-format
 msgid "Session %(sid_s)s successfully removed."
-msgstr ""
+msgstr "Сеанс %(sid_s)s паспяхова выдалены."
 
 #: invenio_accounts/views/security.py:69
 #, python-format
 msgid "Unable to remove the session %(sid_s)s."
-msgstr ""
+msgstr "Немагчыма выдаліць сеанс %(sid_s)s."
 
 #: invenio_administration/admin.py:55
 msgid "Administration"
@@ -406,16 +405,18 @@ msgstr ""
 msgid ""
 "Cannot instantiate administration view {name} without a default GET view"
 msgstr ""
+"Немагчыма стварыць экзэмпляр адміністравання {name} без прагляду GET па "
+"змаўчанні"
 
 #: invenio_administration/marshmallow_utils.py:68
 #, python-format
 msgid "Unrecognized field type: %(field_type)s"
-msgstr ""
+msgstr "Нераспазнаны тып поля: %(field_type)s"
 
 #: invenio_administration/marshmallow_utils.py:165
 #, python-format
 msgid "Unrecognised schema field %(field)s: %(field_type_name)s"
-msgstr ""
+msgstr "Нераспазнанае поле схемы %(field)s: %(field_type_name)s"
 
 #: invenio_administration/menu/menu.py:82
 #, python-format
@@ -424,7 +425,7 @@ msgstr "%(icon)s Адміністраванне"
 
 #: invenio_administration/menu/menu.py:94
 msgid "Item should be MenuItem instance."
-msgstr ""
+msgstr "Элемент павінен быць асобнікам MenuItem."
 
 #: invenio_administration/templates/semantic-ui/invenio_administration/base.html:26
 msgid "Side menu"
@@ -452,7 +453,7 @@ msgstr "Стварыць"
 
 #: invenio_administration/templates/semantic-ui/invenio_administration/header/header.html:17
 msgid "Home navigation"
-msgstr ""
+msgstr "Галоўная навігацыя"
 
 #: invenio_administration/templates/semantic-ui/invenio_administration/header/header.html:19
 msgid "Back to front page"
@@ -493,19 +494,19 @@ msgstr "Пераключыць бакавое меню"
 
 #: invenio_administration/views/base.py:261
 msgid "Resource details"
-msgstr ""
+msgstr "Дэталі рэсурсу"
 
 #: invenio_administration/views/base.py:323
 msgid "Edit resource"
-msgstr ""
+msgstr "Рэдагаваць рэсурс"
 
 #: invenio_administration/views/base.py:330
 msgid "Create resource"
-msgstr ""
+msgstr "Стварыць рэсурс"
 
 #: invenio_app_rdm/config.py:269
 msgid "The turn-key research data management repository"
-msgstr ""
+msgstr "Сховішча кіравання дадзенымі даследаванняў пад ключ"
 
 #: invenio_app_rdm/config.py:308
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/site_footer.html:16
@@ -566,7 +567,7 @@ msgstr "Фармат файла цытавання"
 
 #: invenio_app_rdm/config.py:907
 msgid "Data Package JSON"
-msgstr ""
+msgstr "Пакет дадзеных JSON"
 
 #: invenio_app_rdm/config.py:1102
 msgid "APA"
@@ -641,11 +642,11 @@ msgstr "Адправіць"
 
 #: invenio_app_rdm/administration/audit_logs/audit_logs.py:38
 msgid "Resource"
-msgstr ""
+msgstr "Рэсурс"
 
 #: invenio_app_rdm/administration/audit_logs/audit_logs.py:43
 msgid "Resource ID"
-msgstr ""
+msgstr "Ідэнтыфікатар рэсурсу"
 
 #: invenio_app_rdm/administration/audit_logs/audit_logs.py:47
 msgid "Action"
@@ -671,11 +672,11 @@ msgstr "Створана"
 
 #: invenio_app_rdm/administration/audit_logs/audit_logs.py:62
 msgid "View Log"
-msgstr ""
+msgstr "Прагляд часопіса"
 
 #: invenio_app_rdm/administration/audit_logs/audit_logs.py:67
 msgid "View Changes"
-msgstr ""
+msgstr "Праглядзіце змены"
 
 #: invenio_app_rdm/administration/domains/domains.py:41
 #: invenio_app_rdm/administration/domains/domains.py:42
@@ -748,6 +749,10 @@ msgid ""
 "domain require moderation), verified (users in domain does not require "
 "moderation) or blocked (users cannot register using this domain)."
 msgstr ""
+"Статус дамена. Адзін з новых (дамен патрабуе праверкі), мадэраваны "
+"(карыстальнікі ў дамене патрабуюць мадэрацыі), правераны (карыстальнікі ў "
+"дамене не патрабуюць мадэрацыі) або заблакіраваны (карыстальнікі не могуць "
+"зарэгістравацца з дапамогай гэтага дамена)."
 
 #: invenio_app_rdm/administration/domains/domains.py:94
 #: invenio_app_rdm/administration/domains/domains.py:147
@@ -756,7 +761,7 @@ msgstr "Катэгорыя"
 
 #: invenio_app_rdm/administration/domains/domains.py:95
 msgid "A label to categorise the domain."
-msgstr ""
+msgstr "Метка для класіфікацыі дамена."
 
 #: invenio_app_rdm/administration/domains/domains.py:107
 #: invenio_app_rdm/administration/domains/domains.py:148
@@ -766,15 +771,17 @@ msgstr "Адзначана"
 #: invenio_app_rdm/administration/domains/domains.py:109
 msgid "Used by automatic processes to flag the domain as requiring review."
 msgstr ""
+"Выкарыстоўваецца аўтаматычнымі працэсамі для пазнакі дамена як "
+"патрабавальнага разгляду."
 
 #: invenio_app_rdm/administration/domains/domains.py:114
 #: invenio_app_rdm/administration/domains/domains.py:149
 msgid "Source of flag"
-msgstr ""
+msgstr "Крыніца сцяга"
 
 #: invenio_app_rdm/administration/domains/domains.py:115
 msgid "Which source flagged the domain."
-msgstr ""
+msgstr "Якая крыніца пазначыла дамен."
 
 #: invenio_app_rdm/administration/domains/domains.py:125
 msgid "Create domain"
@@ -805,7 +812,7 @@ msgstr "Арганізацыя"
 #: invenio_app_rdm/administration/records/records.py:30
 #: invenio_app_rdm/administration/records/records.py:114
 msgid "Records & files"
-msgstr ""
+msgstr "Запісы і файлы"
 
 #: invenio_app_rdm/administration/records/records.py:41
 #: invenio_app_rdm/administration/records/records.py:125
@@ -841,12 +848,12 @@ msgstr "Аднавіць запіс"
 
 #: invenio_app_rdm/administration/records/records.py:60
 msgid "Compare revisions"
-msgstr ""
+msgstr "Параўнайце рэвізіі"
 
 #: invenio_app_rdm/administration/records/records.py:112
 #: invenio_app_rdm/administration/records/records.py:113
 msgid "Drafts"
-msgstr ""
+msgstr "Чарнавікі"
 
 #: invenio_app_rdm/administration/records/records.py:134
 msgid "Set quota"
@@ -856,7 +863,7 @@ msgstr "Усталяваць квоту"
 #: invenio_app_rdm/administration/user_moderation/user_moderation.py:31
 #: invenio_app_rdm/administration/user_moderation/user_moderation.py:32
 msgid "Moderation"
-msgstr ""
+msgstr "Умеранасць"
 
 #: invenio_app_rdm/administration/user_moderation/user_moderation.py:58
 msgid "Email domain"
@@ -864,7 +871,7 @@ msgstr "Дамен электроннай пошты"
 
 #: invenio_app_rdm/administration/user_moderation/user_moderation.py:64
 msgid "Activity"
-msgstr ""
+msgstr "актыўнасць"
 
 #: invenio_app_rdm/administration/user_moderation/user_moderation.py:77
 #: invenio_app_rdm/administration/users/users.py:79
@@ -917,7 +924,7 @@ msgstr "Заблакіравана ў"
 #: invenio_app_rdm/administration/users/users.py:57
 #: invenio_app_rdm/administration/users/users.py:59
 msgid "User management"
-msgstr ""
+msgstr "Кіраванне карыстальнікамі"
 
 #: invenio_app_rdm/administration/users/users.py:84
 msgid "Restore"
@@ -933,7 +940,7 @@ msgstr "Падрабязнасці аб карыстальніку"
 
 #: invenio_app_rdm/communities_ui/templates/semantic-ui/invenio_communities/details/browse/index.html:40
 msgid "Subcommunities"
-msgstr ""
+msgstr "Супольнасць"
 
 #: invenio_app_rdm/communities_ui/templates/semantic-ui/invenio_communities/details/browse/index.html:44
 msgid "See all"
@@ -941,7 +948,7 @@ msgstr "Глядзець усе"
 
 #: invenio_app_rdm/communities_ui/templates/semantic-ui/invenio_communities/details/browse/index.html:54
 msgid "This community has no subcommunities"
-msgstr ""
+msgstr "У гэтай суполкі няма падсупольнасцей"
 
 #: invenio_app_rdm/communities_ui/templates/semantic-ui/invenio_communities/records/index.html:12
 msgid "Search "
@@ -957,11 +964,11 @@ msgstr "Рэдагаваць загружаны матэрыял"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/detail.html:51
 msgid "Information banner"
-msgstr ""
+msgstr "Інфармацыйны банер"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/detail.html:80
 msgid "Part of"
-msgstr ""
+msgstr "Частка"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/detail.html:91
 msgid "Community visibility"
@@ -1007,7 +1014,9 @@ msgid ""
 "                    There is a %(link_start)snewer version%(link_end)s of the record\n"
 "                    available.\n"
 "                  "
-msgstr "Ёсць %(link_start)sбольш новая версія%(link_end)s запісу."
+msgstr ""
+"\n"
+"Ёсць %(link_start)sбольш новая версія%(link_end)s запісу."
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/detail.html:160
 msgid "Record access information"
@@ -1022,7 +1031,7 @@ msgstr "Падстава"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/detail.html:180
 msgid "Back-navigation"
-msgstr ""
+msgstr "Назад-навігацыя"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/detail.html:182
 msgid "Back to edit"
@@ -1179,6 +1188,7 @@ msgid ""
 "      The record you are trying to access was removed from %(sitename)s. The\n"
 "      metadata of the record is kept for archival purposes."
 msgstr ""
+"\n"
 "Запіс, які вы спрабуеце адкрыць, быў выдалены з %(sitename)s.\n"
 "      Метададзеныя гэтага запісу захаваны ў архіўных мэтах."
 
@@ -1204,15 +1214,15 @@ msgstr "Бібліяграфічная спасылка:"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/details/access-form.html:16
 msgid "You are currently not logged in"
-msgstr ""
+msgstr "Вы не ўвайшлі ў сістэму"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/details/access-form.html:16
 msgid "Do you have an account?"
-msgstr ""
+msgstr "У вас ёсць рахунак?"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/details/access-form.html:17
 msgid "Log in here"
-msgstr ""
+msgstr "Увайдзіце тут"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/details/access-form.html:22
 msgid "You are logged in as"
@@ -1220,15 +1230,15 @@ msgstr "Вы ўвайшлі ў якасці"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/details/access-form.html:30
 msgid "Not you?"
-msgstr ""
+msgstr "не ты?"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/details/access-form.html:31
 msgid "to switch account."
-msgstr ""
+msgstr "каб пераключыць уліковы запіс."
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/details/contact.html:11
 msgid "Send message"
-msgstr ""
+msgstr "Адправіць паведамленне"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/details/creatibutors.html:16
 #: invenio_app_rdm/requests_ui/templates/semantic-ui/invenio_requests/macros/request_header.html:73
@@ -1371,7 +1381,7 @@ msgstr "Загалоўная старонка"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/details/side_bar/details.html:29
 msgid "Thesis"
-msgstr ""
+msgstr "Дыпломная праца"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/details/side_bar/details.html:30
 msgid "Conference"
@@ -1415,7 +1425,7 @@ msgstr "Адкрываецца ў новай укладцы"
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/details/side_bar/licenses.html:15
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/details/side_bar/licenses.html:18
 msgid "Read more"
-msgstr ""
+msgstr "Больш падрабязна"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/details/side_bar/licenses.html:26
 msgid "Rights"
@@ -1480,11 +1490,11 @@ msgstr "Афіліяцыі для"
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/detail.html:68
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/detail.html:71
 msgid "Missing description type!"
-msgstr ""
+msgstr "Адсутнічае тып апісання!"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/detail.html:90
 msgid "Unknown date type"
-msgstr ""
+msgstr "Невядомы тып даты"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/detail.html:130
 msgid "Open external link"
@@ -1502,11 +1512,11 @@ msgstr "DOI"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/doi.html:17
 msgid "Get the DOI badge!"
-msgstr ""
+msgstr "Атрымайце значок DOI!"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/doi.html:23
 msgid "DOI Badge"
-msgstr ""
+msgstr "Значок DOI"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/files.html:45
 msgid "File preview"
@@ -1514,13 +1524,15 @@ msgstr "Папярэдні прагляд файла"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/files.html:60
 msgid "This file cannot be previewed"
-msgstr ""
+msgstr "Гэты файл не можа быць прагледжаны"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/files.html:63
 msgid ""
 "This file is an external reference and not stored directly in this repository.\n"
 "To access its content, please download it and open it locally."
 msgstr ""
+"Гэты файл з'яўляецца знешняй спасылкай і не захоўваецца непасрэдна ў гэтым сховішчы.\n"
+"Каб атрымаць доступ да змесціва, спампуйце яго і адкрыйце лакальна."
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/files.html:90
 msgid "Name"
@@ -1544,7 +1556,7 @@ msgstr ""
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/files.html:133
 msgid "N/A (external)"
-msgstr ""
+msgstr "Н/Д (знешні)"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/files.html:142
 msgid "Download"
@@ -1556,7 +1568,7 @@ msgstr "Невядома"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/stats_popup.html:9
 msgid "See the full number"
-msgstr ""
+msgstr "Глядзіце поўны нумар"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/version.html:13
 msgid "Version"
@@ -1564,25 +1576,25 @@ msgstr "Па версіі"
 
 #: invenio_app_rdm/records_ui/templates/semantic-ui/invenio_app_rdm/records/macros/version.html:14
 msgid "No DOI available"
-msgstr ""
+msgstr "DOI адсутнічае"
 
 #: invenio_app_rdm/records_ui/views/deposits.py:103
 msgid "Digital Object Identifier"
-msgstr ""
+msgstr "Лічбавы ідэнтыфікатар аб'екта"
 
 #: invenio_app_rdm/records_ui/views/deposits.py:105
 msgid "Copy/paste your existing DOI here..."
-msgstr ""
+msgstr "Скапіруйце/устаўце сюды існуючы DOI..."
 
 #: invenio_app_rdm/records_ui/views/deposits.py:109
 #, python-format
 msgid "Discard the reserved %(scheme_label)s."
-msgstr ""
+msgstr "Адмоўцеся ад зарэзерваванага %(scheme_label)s."
 
 #: invenio_app_rdm/records_ui/views/deposits.py:112
 #, python-format
 msgid "Get a %(scheme_label)s now!"
-msgstr ""
+msgstr "Атрымайце %(scheme_label)s зараз!"
 
 #: invenio_app_rdm/records_ui/views/deposits.py:115
 #, python-format
@@ -1591,6 +1603,9 @@ msgid ""
 "files prior to upload). The %(scheme_label)s is registered when your upload "
 "is published."
 msgstr ""
+"Зарэзервуйце %(scheme_label)s, націснуўшы кнопку (каб яго можна было "
+"ўключыць у файлы перад загрузкай). %(scheme_label)s рэгіструецца пры "
+"публікацыі вашай загрузкі."
 
 #: invenio_app_rdm/records_ui/views/deposits.py:121
 #, python-format
@@ -1598,6 +1613,8 @@ msgid ""
 "A %(scheme_label)s allows your upload to be easily and unambiguously cited. "
 "Example: 10.1234/foo.bar"
 msgstr ""
+"%(scheme_label)s дазваляе лёгка і адназначна цытаваць вашу загрузку. "
+"Прыклад: 10.1234/foo.bar"
 
 #: invenio_app_rdm/records_ui/views/deposits.py:233
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/searchbar.html:18
@@ -1629,7 +1646,7 @@ msgstr "Запіс"
 
 #: invenio_app_rdm/requests_ui/templates/semantic-ui/invenio_requests/community-submission/index.html:77
 msgid "Checks"
-msgstr ""
+msgstr "Праверкі"
 
 #: invenio_app_rdm/requests_ui/templates/semantic-ui/invenio_requests/guest-access-request/index.html:13
 msgid "Access request"
@@ -1653,19 +1670,19 @@ msgstr "Аб InvenioRDM"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/footer.html:19
 msgid "Product page"
-msgstr ""
+msgstr "Старонка тавару"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/footer.html:20
 msgid "Features"
-msgstr ""
+msgstr "Асаблівасці"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/footer.html:21
 msgid "Roadmap"
-msgstr ""
+msgstr "Дарожная карта"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/footer.html:22
 msgid "Demo site"
-msgstr ""
+msgstr "Дэма-сайт"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/footer.html:25
 msgid "Get involved"
@@ -1677,11 +1694,11 @@ msgstr "GitHub"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/footer.html:27
 msgid "Project Milestones"
-msgstr ""
+msgstr "Вехі праекта"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/footer.html:28
 msgid "Documentation"
-msgstr ""
+msgstr "Дакументацыя"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/footer.html:31
 msgid "Community"
@@ -1689,23 +1706,23 @@ msgstr "Супольнасць"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/footer.html:32
 msgid "Chatroom"
-msgstr ""
+msgstr "Чат"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/footer.html:33
 msgid "Forum"
-msgstr ""
+msgstr "Форум"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/footer.html:34
 msgid "Events & training"
-msgstr ""
+msgstr "Падзеі і навучанне"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/header.html:19
 msgid "Impersonated session"
-msgstr ""
+msgstr "Імітаваны сеанс"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/header.html:21
 msgid "You must logout after you finish with you inquiry!"
-msgstr ""
+msgstr "Вы павінны выйсці з сістэмы пасля завяршэння запыту!"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/header.html:38
 #: invenio_app_rdm/theme/templates/themes/default/invenio_app_rdm/header.html:37
@@ -1747,10 +1764,13 @@ msgid ""
 "Configure the datamodel, resource types, permissions and much more to make "
 "it suit your needs! For more information on how to do it visit the"
 msgstr ""
+"Наладзьце мадэль даных, тыпы рэсурсаў, дазволы і многае іншае, каб яно "
+"адпавядала вашым патрэбам! Для атрымання дадатковай інфармацыі аб тым, як "
+"гэта зрабіць, наведайце"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/intro_section.html:30
 msgid "configuration section in the docs"
-msgstr ""
+msgstr "раздзел канфігурацыі ў дакументах"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/intro_section.html:42
 msgid "Customize"
@@ -1761,6 +1781,8 @@ msgid ""
 "Customize the layout and adapt the styling to match your institution's. See "
 "how to do so"
 msgstr ""
+"Наладзьце макет і адаптуйце стыль у адпаведнасці з вашым установай. "
+"Паглядзіце, як гэта зрабіць"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/intro_section.html:47
 msgid "here"
@@ -1768,15 +1790,15 @@ msgstr "тут"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/intro_section.html:58
 msgid "Use it!"
-msgstr ""
+msgstr "Выкарыстоўвайце гэта!"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/intro_section.html:60
 msgid "Use and explore your InvenioRDM instance."
-msgstr ""
+msgstr "Выкарыстоўвайце і вывучайце свой асобнік InvenioRDM."
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/intro_section.html:62
 msgid "Use"
-msgstr ""
+msgstr "Выкарыстоўвайце"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/intro_section.html:76
 msgid "Docs"
@@ -1788,7 +1810,7 @@ msgstr "Код"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/intro_section.html:92
 msgid "To disable this section, add"
-msgstr ""
+msgstr "Каб адключыць гэты раздзел, дадайце"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/intro_section.html:94
 msgid "to your invenio.cfg file."
@@ -1796,7 +1818,7 @@ msgstr "у вашым файле invenio.cfg."
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/searchbar.html:8
 msgid "In this collection"
-msgstr ""
+msgstr "У гэтай калекцыі"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/searchbar.html:13
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/searchbar.html:26
@@ -1818,51 +1840,54 @@ msgid ""
 "The following files were flagged as 'unhealthy'. This means that the "
 "checksum check failed or timed out. Please take any action if needed."
 msgstr ""
+"Наступныя файлы былі пазначаны як \"нездаровыя\". Гэта азначае, што праверка"
+" кантрольнай сумы не атрымалася або час чакання скончыўся. Пры неабходнасці "
+"прыміце якія-небудзь меры."
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/files_integrity_report/email/files_integrity_report.html:15
 #, python-brace-format
 msgid "ID: {}"
-msgstr ""
+msgstr "ID: {}"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/files_integrity_report/email/files_integrity_report.html:16
 #, python-brace-format
 msgid "URI: {}"
-msgstr ""
+msgstr "URI: {}"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/files_integrity_report/email/files_integrity_report.html:18
 #, python-brace-format
 msgid "Name: {}"
-msgstr ""
+msgstr "Імя: {}"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/files_integrity_report/email/files_integrity_report.html:20
 #, python-brace-format
 msgid "Created: {}"
-msgstr ""
+msgstr "Створана: {}"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/files_integrity_report/email/files_integrity_report.html:21
 #, python-brace-format
 msgid "Checksum: {}"
-msgstr ""
+msgstr "Кантрольная сума: {}"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/files_integrity_report/email/files_integrity_report.html:22
 #, python-brace-format
 msgid "Last check date: {}"
-msgstr ""
+msgstr "Дата апошняй праверкі: {}"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/files_integrity_report/email/files_integrity_report.html:23
 #, python-brace-format
 msgid "Last check FAILED with result: {}"
-msgstr ""
+msgstr "Апошняя праверка НЕ ​​ВЫДАЛА з вынікам: {}"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/files_integrity_report/email/files_integrity_report.html:25
 #, python-brace-format
 msgid "Record: {}"
-msgstr ""
+msgstr "Запіс: {}"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/files_integrity_report/email/files_integrity_report.html:28
 #, python-brace-format
 msgid "Draft: {}"
-msgstr ""
+msgstr "Чарнавік: {}"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/help/search.de.html:9
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/help/search.en.html:8
@@ -1882,11 +1907,11 @@ msgstr "ЧАВА па версіянаванні"
 
 #: invenio_app_rdm/theme/templates/semantic-ui/invenio_app_rdm/macros/records_list.html:10
 msgid "Recent uploads"
-msgstr ""
+msgstr "Апошнія загрузкі"
 
 #: invenio_app_rdm/theme/templates/themes/default/invenio_app_rdm/site_footer.html:22
 msgid "Verified community"
-msgstr ""
+msgstr "Правераная суполка"
 
 #: invenio_app_rdm/theme/templates/themes/default/invenio_app_rdm/site_footer.html:29
 msgid "Privacy policy"
@@ -1914,7 +1939,7 @@ msgstr "Новая супольнасць"
 
 #: invenio_banners/config.py:16
 msgid "Info"
-msgstr ""
+msgstr "Інфармацыя"
 
 #: invenio_banners/config.py:17
 msgid "Warning"
@@ -1941,7 +1966,7 @@ msgstr "Дата і час заканчэння"
 #: invenio_banners/administration/banners.py:26
 #: invenio_banners/administration/banners.py:27
 msgid "Banners"
-msgstr ""
+msgstr "Банеры"
 
 #: invenio_banners/administration/banners.py:38
 msgid "Id"
@@ -1973,6 +1998,9 @@ msgid ""
 "to future date/time to delay the banner. Note: specify time in UTC time "
 "standard."
 msgstr ""
+"Дата/час актывацыі банэра. Фармат уводу: гггг-мм-дд чч:хх:сс. Усталюйце "
+"дату/час у будучыні, каб затрымаць банэр. Заўвага: указвайце час у фармаце "
+"UTC."
 
 #: invenio_banners/administration/banners.py:63
 #: invenio_banners/administration/banners.py:74
@@ -1991,6 +2019,9 @@ msgid ""
 "An empty value makes the banner active until manually disabled via the "
 "active flag. Note: specify time in UTC time standard."
 msgstr ""
+"Дата/час, каб зрабіць банэр неактыўным. Фармат уводу: гггг-мм-дд чч:хх:сс.  "
+"Пустое значэнне робіць банер актыўным, пакуль ён не будзе адключаны ўручную "
+"праз сцяг актыўнасці. Заўвага: указвайце час у фармаце UTC."
 
 #: invenio_banners/administration/banners.py:80
 msgid "Message to be displayed on the banner. HTML format is supported."
@@ -2004,30 +2035,41 @@ msgid ""
 "with `/records` will return an active banner (`/records`, `/records/1234`, "
 "etc.). An empty value makes the banner active for any URL."
 msgstr ""
+"Прэфікс шляху URL (у тым ліку першы /), каб вызначыць, дзе паведамленне "
+"будзе актыўным на сайце. Напрыклад, калі вы ўводзіце `/records`, любы URL, "
+"які пачынаецца з `/records`, верне актыўны банер (`/records`, "
+"`/records/1234` і г.д.). Пустое значэнне робіць банер актыўным для любога "
+"URL."
 
 #: invenio_banners/administration/banners.py:100
 msgid ""
 "Banner category. `Info` option displays a blue banner. `Warning` option "
 "displays an orange banner. `Other` option displays a gray banner."
 msgstr ""
+"Катэгорыя банэра. Параметр `Інфармацыя` адлюстроўвае сіні банер. Параметр "
+"`Папярэджанне` паказвае аранжавы банер. Параметр \"Іншае\" паказвае шэры "
+"банер."
 
 #: invenio_banners/administration/banners.py:115
 msgid ""
 "Tick it to activate the banner: banner will be displayed according to "
 "start/end times. If not activated, start/end times will be ignored."
 msgstr ""
+"Адзначце яго, каб актываваць банэр: банэр будзе адлюстроўвацца ў "
+"адпаведнасці з часам пачатку/канца. Калі не актывавана, час пачатку/канца "
+"будзе ігнаравацца."
 
 #: invenio_banners/administration/banners.py:131
 msgid "Edit Banner"
-msgstr ""
+msgstr "Рэдагаваць банер"
 
 #: invenio_banners/administration/banners.py:150
 msgid "Create Banner"
-msgstr ""
+msgstr "Стварыць банер"
 
 #: invenio_banners/administration/banners.py:166
 msgid "Banner Details"
-msgstr ""
+msgstr "Дэталі банера"
 
 #: invenio_banners/services/config.py:36
 msgid "Ascending"
@@ -2107,11 +2149,11 @@ msgstr "Поўны адміністрацыйны доступ да ўсёй с�
 #: invenio_communities/errors.py:28
 #, python-brace-format
 msgid "A featured community entry with {q} does not exist."
-msgstr ""
+msgstr "Выбранага запісу ў суполцы з {q} не існуе."
 
 #: invenio_communities/errors.py:40
 msgid "No logo exists for this community."
-msgstr ""
+msgstr "Для гэтай суполкі не існуе лагатыпа."
 
 #: invenio_communities/errors.py:52
 #, python-brace-format
@@ -2119,6 +2161,8 @@ msgid ""
 "Logo size limit exceeded. Limit: {limit_value} {limit_unit} Given: "
 "{file_size_value} {file_size_unit}"
 msgstr ""
+"Перавышаны ліміт памеру лагатыпа. Ліміт: {limit_value} {limit_unit} Дадзена:"
+" {file_size_value} {file_size_unit}"
 
 #: invenio_communities/errors.py:69
 #, python-format
@@ -2129,15 +2173,24 @@ msgid_plural ""
 "There are %(num)s requests open for this community. Please, resolve all of "
 "them before deleting this community."
 msgstr[0] ""
+"Для гэтай супольнасці ёсць %(num)s адкрыты запыт. Калі ласка, вырашыце яго "
+"перад выдаленнем гэтай супольнасці."
 msgstr[1] ""
+"Для гэтай супольнасці ёсць %(num)s адкрытыя запыты. Калі ласка, вырашыце іх "
+"усе перад выдаленнем гэтай супольнасці."
 msgstr[2] ""
+"Для гэтай супольнасці ёсць %(num)s адкрытых запытаў. Калі ласка, вырашыце іх"
+" усе перад выдаленнем гэтай супольнасці."
 msgstr[3] ""
+"Для гэтай супольнасці ёсць %(num)s адкрытых запытаў. Калі ласка, вырашыце іх"
+" усе перад выдаленнем гэтай супольнасці."
 
 #: invenio_communities/errors.py:101
 msgid ""
 "Cannot set community as the default. The record has not been added to the "
 "community."
 msgstr ""
+"Немагчыма ўсталяваць супольнасць па змаўчанні. Запіс не дададзены ў суполку."
 
 #: invenio_communities/ext.py:167
 #: invenio_communities/templates/semantic-ui/invenio_communities/details/members/base.html:20
@@ -2154,15 +2207,15 @@ msgstr "Палітыка курыравання"
 
 #: invenio_communities/ext.py:191
 msgid "About"
-msgstr ""
+msgstr "Аб"
 
 #: invenio_communities/roles.py:64
 msgid "Only one role be defined as owner."
-msgstr ""
+msgstr "Толькі адна роля можа быць вызначана як уладальнік."
 
 #: invenio_communities/roles.py:66
 msgid "One role must be defined as owner."
-msgstr ""
+msgstr "Адна роля павінна быць вызначана як уладальнік."
 
 #: invenio_communities/communities/schema.py:55
 #, python-brace-format
@@ -2174,11 +2227,13 @@ msgstr ""
 #: invenio_communities/communities/schema.py:65
 #, python-brace-format
 msgid "Field cannot be longer than {max} characters."
-msgstr ""
+msgstr "Даўжыня поля не можа перавышаць {max} сімвалаў."
 
 #: invenio_communities/communities/schema.py:76
 msgid "The ID must not be an Universally Unique IDentifier (UUID)."
 msgstr ""
+"Ідэнтыфікатар не павінен быць універсальным унікальным ідэнтыфікатарам "
+"(UUID)."
 
 #: invenio_communities/communities/schema.py:245
 msgid "The identifier should contain only letters, numbers, or dashes."
@@ -2186,15 +2241,15 @@ msgstr "Ідэнтыфікатар павінен змяшчаць толькі 
 
 #: invenio_communities/communities/schema.py:338
 msgid "start date"
-msgstr ""
+msgstr "дата пачатку"
 
 #: invenio_communities/communities/schema.py:339
 msgid "Accepted format: YYYY-MM-DD hh:mm"
-msgstr ""
+msgstr "Прымальны фармат: ГГГГ-ММ-ДД чч:хх"
 
 #: invenio_communities/communities/schema.py:351
 msgid "Deleted community"
-msgstr ""
+msgstr "Выдаленая суполка"
 
 #: invenio_communities/communities/schema.py:352
 msgid "The community was deleted."
@@ -2207,11 +2262,11 @@ msgstr "Запіс быў выдалены."
 
 #: invenio_communities/communities/resources/ui_schema.py:57
 msgid "System (automatic)"
-msgstr ""
+msgstr "Сістэма (аўтаматычная)"
 
 #: invenio_communities/communities/resources/ui_schema.py:59
 msgid "Admin"
-msgstr ""
+msgstr "Адмін"
 
 #: invenio_communities/communities/services/components.py:40
 msgid "A community with this identifier already exists."
@@ -2232,27 +2287,27 @@ msgstr "Гэтая суполка не публічная."
 #: invenio_communities/communities/services/components.py:177
 #, python-format
 msgid "parent.communities.ids:%(id)s"
-msgstr ""
+msgstr "parent.communities.ids:%(id)s"
 
 #: invenio_communities/communities/services/components.py:320
 msgid "Assigned parent is not allowed to be a parent."
-msgstr ""
+msgstr "Прызначаны бацька не можа быць бацькам."
 
 #: invenio_communities/communities/services/components.py:324
 msgid "Community allowed to be a parent can't be a child."
-msgstr ""
+msgstr "Супольнасць, якой дазволена быць бацькам, не можа быць дзіцем."
 
 #: invenio_communities/communities/services/components.py:328
 msgid "Assigned parent community cannot also have a parent."
-msgstr ""
+msgstr "Прызначаная бацькоўская супольнасць не можа таксама мець бацькоў."
 
 #: invenio_communities/communities/services/components.py:332
 msgid "Assigned parent community cannot be the same as child."
-msgstr ""
+msgstr "Прызначаная бацькоўская супольнасць не можа супадаць з даччынай."
 
 #: invenio_communities/communities/services/components.py:335
 msgid "Assigned parent community does not exist."
-msgstr ""
+msgstr "Прызначаная бацькоўская супольнасць не існуе."
 
 #: invenio_communities/communities/services/config.py:58
 msgid "Featured"
@@ -2296,21 +2351,21 @@ msgstr "Няма дадзеных у полі, абавязковым да за�
 
 #: invenio_communities/members/resources/config.py:44
 msgid "Invalid member specified."
-msgstr ""
+msgstr "Указаны няправільны член."
 
 #: invenio_communities/members/resources/config.py:50
 msgid "A member was already added or invited."
-msgstr ""
+msgstr "Удзельнік ужо дададзены або запрошаны."
 
 #: invenio_communities/members/services/components.py:34
 #: invenio_communities/members/services/components.py:43
 msgid "Community must be defined."
-msgstr ""
+msgstr "Супольнасць павінна быць вызначана."
 
 #: invenio_communities/members/services/components.py:49
 #, python-format
 msgid "Member must be 'MemberMixin' or 'dict' but was %(type)s"
-msgstr ""
+msgstr "Удзельнік павінен быць «MemberMixin» або «dict», але быў %(type)s"
 
 #: invenio_communities/members/services/facets.py:18
 msgid "Role"
@@ -2348,7 +2403,7 @@ msgstr "Невалідная роля."
 
 #: invenio_communities/members/services/fields.py:45
 msgid "Not a valid role to serialize."
-msgstr ""
+msgstr "Недапушчальная роля для серыялізацыі."
 
 #: invenio_communities/members/services/request.py:108
 msgid "Community invitation"
@@ -2360,7 +2415,7 @@ msgstr "Запыт на ўдзел"
 
 #: invenio_communities/members/services/schemas.py:89
 msgid "Missing fields 'role' and/or 'visible'."
-msgstr ""
+msgstr "Адсутнічаюць палі «роля» і/або «бачны»."
 
 #: invenio_communities/members/services/schemas.py:123
 msgid "Untitled"
@@ -2368,21 +2423,21 @@ msgstr "Без назвы"
 
 #: invenio_communities/members/services/service.py:201
 msgid "Must be false"
-msgstr ""
+msgstr "Павінна быць ілжывым"
 
 #: invenio_communities/members/services/service.py:223
 msgid "Invalid member type: email"
-msgstr ""
+msgstr "Няправільны тып удзельніка: электронная пошта"
 
 #: invenio_communities/members/services/service.py:282
 #, python-format
 msgid "Invitation to join \"%(community)s\""
-msgstr ""
+msgstr "Запрашэнне далучыцца да \"%(community)s\""
 
 #: invenio_communities/members/services/service.py:285
 #, python-format
 msgid "You will join as \"%(role)s\"."
-msgstr ""
+msgstr "Вы далучыцеся як \"%(role)s\"."
 
 #: invenio_communities/members/services/service.py:542
 #: invenio_communities/members/services/service.py:662
@@ -2402,12 +2457,12 @@ msgstr ""
 #: invenio_communities/members/services/service.py:588
 #, python-format
 msgid "You will join as \"%(role)s\" (changed from: \"%(previous)s\")."
-msgstr ""
+msgstr "Вы далучыцеся як \"%(role)s\" (зменена з: \"%(previous)s\")."
 
 #: invenio_communities/members/services/service.py:764
 #, python-format
 msgid "Request to join \"%(community)s\""
-msgstr ""
+msgstr "Запыт на далучэнне да \"%(community)s\""
 
 #: invenio_communities/requests/user_moderation/actions.py:71
 msgid "User was blocked"
@@ -2419,11 +2474,11 @@ msgstr "Запыт на даданне ў падсупольнасці"
 
 #: invenio_communities/subcommunities/services/request.py:151
 msgid "Subcommunity invitation"
-msgstr ""
+msgstr "Запрашэнне ў суполку"
 
 #: invenio_communities/subcommunities/services/schema.py:50
 msgid "Either community_id or community should be provided."
-msgstr ""
+msgstr "Трэба ўказаць або community_id або community."
 
 #: invenio_communities/subcommunities/services/service.py:85
 msgid "Parent community does not accept subcommunities."
@@ -2432,7 +2487,7 @@ msgstr "Бацькоўская супольнасць не прымае падс
 #: invenio_communities/subcommunities/services/service.py:114
 #, python-format
 msgid "Inclusion of subcommunity \"%(community)s\""
-msgstr ""
+msgstr "Уключэнне субсупольнасці \"%(community)s\""
 
 #: invenio_communities/templates/semantic-ui/invenio_communities/frontpage.html:31
 msgid ""
@@ -2463,10 +2518,13 @@ msgid ""
 "        The community you are trying to access was removed from %(sitename)s. The\n"
 "        metadata of the community is kept for archival purposes."
 msgstr ""
+"\n"
+"The community you are trying to access was removed from %(sitename)s. The\n"
+"        metadata of the community is kept for archival purposes."
 
 #: invenio_communities/templates/semantic-ui/invenio_communities/details/header.html:120
 msgid "Submission to this community is only allowed to community members."
-msgstr ""
+msgstr "Адпраўка ў гэтую суполку дазволена толькі ўдзельнікам суполкі."
 
 #: invenio_communities/templates/semantic-ui/invenio_communities/details/header.html:135
 msgid "Manage community"
@@ -2474,7 +2532,7 @@ msgstr "Упраўленне супольнасцю"
 
 #: invenio_communities/templates/semantic-ui/invenio_communities/details/new_subcommunity.html:12
 msgid "New subcommunity"
-msgstr ""
+msgstr "Новая субсупольнасць"
 
 #: invenio_communities/templates/semantic-ui/invenio_communities/details/about/index.html:20
 msgid "Awards"
@@ -2510,7 +2568,7 @@ msgstr "Прывілеі"
 
 #: invenio_communities/templates/semantic-ui/invenio_communities/details/settings/base.html:22
 msgid "Submission policy"
-msgstr ""
+msgstr "Палітыка прадстаўлення"
 
 #: invenio_communities/templates/semantic-ui/invenio_communities/details/settings/base.html:23
 msgid "Pages"
@@ -2518,7 +2576,7 @@ msgstr "Старонкі"
 
 #: invenio_communities/templates/semantic-ui/invenio_communities/details/subcommunity/index.html:15
 msgid " subcommunities"
-msgstr ""
+msgstr "субсуполкі"
 
 #: invenio_communities/templates/semantic-ui/invenio_communities/macros/communities_carousel.html:11
 msgid "Featured communities"
@@ -2528,20 +2586,20 @@ msgstr "Выбраныя суполкі"
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:19
 #, python-brace-format
 msgid "💬 New comment on '{request_title}'"
-msgstr ""
+msgstr "💬 Новы каментарый да '{request_title}'"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:26
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:25
 #, python-brace-format
 msgid "'@{user_name}' commented on '{request_title}':"
-msgstr ""
+msgstr "'@{user_name}' пракаментаваў '{request_title}':"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:32
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:58
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:31
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:57
 msgid "Check out the request"
-msgstr ""
+msgstr "Праверце запыт"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:38
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:37
@@ -2565,6 +2623,8 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.decline.jinja:58
 msgid "This is an auto-generated message. To manage notifications, visit your"
 msgstr ""
+"Гэта аўтаматычна створанае паведамленне. Каб кіраваць апавяшчэннямі, "
+"наведайце ваш"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:38
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:37
@@ -2587,25 +2647,25 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.decline.jinja:37
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.decline.jinja:58
 msgid "account settings"
-msgstr ""
+msgstr "налады акаўнта"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:44
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:43
 #, python-brace-format
 msgid "@{user_name} commented on '{request_title}'"
-msgstr ""
+msgstr "@{user_name} пракаментаваў '{request_title}'"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:48
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:47
 #, python-brace-format
 msgid "Check out the request: {request_link}"
-msgstr ""
+msgstr "Праверце запыт: {request_link}"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:54
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:53
 #, python-brace-format
 msgid "*@{user_name}* commented on *{request_title}*"
-msgstr ""
+msgstr "*@{user_name}* пракаментаваў *{request_title}*"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:17
 #, python-brace-format
@@ -2613,6 +2673,7 @@ msgid ""
 "✅ @{user_name} accepted the invitation to join community "
 "'{community_title}'."
 msgstr ""
+"✅ @{user_name} прыняў запрашэнне далучыцца да суполкі '{community_title}'."
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:23
 #, python-brace-format
@@ -2620,13 +2681,15 @@ msgid ""
 "'@{user_name}' accepted the invitation to join your community "
 "'{community_title}'"
 msgstr ""
+"'@{user_name}' прыняў запрашэнне далучыцца да вашай суполкі "
+"'{community_title}'"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:25
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.cancel.jinja:25
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.decline.jinja:25
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.submit.jinja:26
 msgid " with the following message:"
-msgstr ""
+msgstr "з наступным паведамленнем:"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:35
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:67
@@ -2641,7 +2704,7 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.expire.jinja:27
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.expire.jinja:48
 msgid "Check out the invitation"
-msgstr ""
+msgstr "Праверце запрашэнне"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:47
 #, python-brace-format
@@ -2649,6 +2712,8 @@ msgid ""
 "@{user_name} accepted the invitation to join your community "
 "'{community_title}'"
 msgstr ""
+"@{user_name} прыняў запрашэнне далучыцца да вашай суполкі "
+"'{community_title}'"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:50
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:62
@@ -2659,7 +2724,7 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.submit.jinja:51
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.submit.jinja:63
 msgid "with the following message:"
-msgstr ""
+msgstr "з наступным паведамленнем:"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:54
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.cancel.jinja:54
@@ -2668,7 +2733,7 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.submit.jinja:55
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.expire.jinja:41
 msgid "Check out the invitation:"
-msgstr ""
+msgstr "Праверце запрашэнне:"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:59
 #, python-brace-format
@@ -2676,11 +2741,13 @@ msgid ""
 "*@{user_name}* accepted the invitation to join your community "
 "*{community_title}*"
 msgstr ""
+"*@{user_name}* прыняў запрашэнне далучыцца да вашай суполкі "
+"*{community_title}*"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.cancel.jinja:17
 #, python-brace-format
 msgid "❌ Community member invitation cancelled for @{user_name}"
-msgstr ""
+msgstr "❌ Запрашэнне ўдзельніка супольнасці адменена для @{user_name}"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.cancel.jinja:23
 #, python-brace-format
@@ -2688,6 +2755,8 @@ msgid ""
 "The invitation for '@{user_name}' to join community '{community_title}' was "
 "cancelled"
 msgstr ""
+"Запрашэнне для '@{user_name}' далучыцца да суполкі '{community_title}' было "
+"адменена"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.cancel.jinja:47
 #, python-brace-format
@@ -2695,6 +2764,8 @@ msgid ""
 "The invitation for @{user_name} to join your community '{community_title}' "
 "was cancelled"
 msgstr ""
+"Запрашэнне для @{user_name} далучыцца да вашай суполкі '{community_title}' "
+"было адменена"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.cancel.jinja:59
 #, python-brace-format
@@ -2702,11 +2773,13 @@ msgid ""
 "The invitation for *@{user_name}* to join your community "
 "*'{community_title}'* was cancelled"
 msgstr ""
+"Запрашэнне *@{user_name}* далучыцца да вашай суполкі *'{community_title}'* "
+"было адменена"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.decline.jinja:17
 #, python-brace-format
 msgid "⛔️ @{user_name} declined the invitation to join '{community_title}'"
-msgstr ""
+msgstr "⛔️ @{user_name} адхіліў запрашэнне далучыцца да '{community_title}'"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.decline.jinja:23
 #, python-brace-format
@@ -2714,6 +2787,8 @@ msgid ""
 "'@{user_name}' declined the invitation to join your community "
 "'{community_title}'"
 msgstr ""
+"'@{user_name}' адхіліў запрашэнне далучыцца да вашай суполкі "
+"'{community_title}'"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.decline.jinja:47
 #, python-brace-format
@@ -2721,6 +2796,7 @@ msgid ""
 "@{user_name} declined the invitation to join your community "
 "{community_title}"
 msgstr ""
+"@{user_name} адхіліў запрашэнне далучыцца да вашай суполкі {community_title}"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.decline.jinja:59
 #, python-brace-format
@@ -2728,6 +2804,8 @@ msgid ""
 "*@{user_name}* declined the invitation to join your community "
 "*{community_title}*"
 msgstr ""
+"*@{user_name}* адхіліў запрашэнне далучыцца да вашай суполкі "
+"*{community_title}*"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.expire.jinja:17
 #, python-brace-format
@@ -2735,6 +2813,8 @@ msgid ""
 "⌛️ The invitation for @{user_name} to join community '{community_title}' "
 "expired"
 msgstr ""
+"⌛️ Тэрмін дзеяння запрашэння для @{user_name} далучыцца да суполкі "
+"'{community_title}' скончыўся"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.expire.jinja:23
 #, python-brace-format
@@ -2742,6 +2822,8 @@ msgid ""
 "The invitation for '@{user_name}' to join community '{community_title}' has "
 "expired."
 msgstr ""
+"Тэрмін дзеяння запрашэння для '@{user_name}' далучыцца да суполкі "
+"'{community_title}' скончыўся."
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.expire.jinja:38
 #, python-brace-format
@@ -2749,6 +2831,8 @@ msgid ""
 "The invitation for @{user_name} to join community '{community_title}' has "
 "expired."
 msgstr ""
+"Тэрмін дзеяння запрашэння для @{user_name} далучыцца да суполкі "
+"'{community_title}' скончыўся."
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.expire.jinja:45
 #, python-brace-format
@@ -2756,24 +2840,27 @@ msgid ""
 "The invitation for *@{user_name}* to join community *{community_title}* has "
 "expired."
 msgstr ""
+"Тэрмін дзеяння запрашэння *@{user_name}* далучыцца да суполкі "
+"*{community_title}* скончыўся."
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.submit.jinja:18
 #, python-brace-format
 msgid "📬 New invitation to join the community '{community_title}' as '{role}'"
 msgstr ""
+"📬 Новае запрашэнне далучыцца да суполкі '{community_title}' як '{role}'"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.submit.jinja:24
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.submit.jinja:48
 #, python-brace-format
 msgid ""
 "You have been invited to join community '{community_title}' as '{role}'"
-msgstr ""
+msgstr "Вас запрасілі далучыцца да суполкі '{community_title}' як '{role}'"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.submit.jinja:60
 #, python-brace-format
 msgid ""
 "You have been invited to join community *{community_title}* as *{role}*"
-msgstr ""
+msgstr "Вас запрасілі далучыцца да суполкі *{community_title}* як *{role}*"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.accept.jinja:21
 #, python-brace-format
@@ -2781,6 +2868,8 @@ msgid ""
 "✅ Invitation accepted for {community_title} to join the "
 "{parent_community_title} community"
 msgstr ""
+"✅ Запрашэнне {community_title} прынята далучыцца да супольнасці "
+"{parent_community_title}"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.accept.jinja:27
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.accept.jinja:43
@@ -2789,6 +2878,8 @@ msgid ""
 "@{username} accepted the invitation for \"{community_title}\" to join as a "
 "subcommunity of \"{parent_community_title}\"."
 msgstr ""
+"@{username} прыняў запрашэнне «{community_title}» далучыцца да "
+"падсупольнасці «{parent_community_title}»."
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.accept.jinja:31
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.accept.jinja:55
@@ -2803,7 +2894,7 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.decline.jinja:31
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.decline.jinja:55
 msgid "View the request"
-msgstr ""
+msgstr "Праглядзіце запыт"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.accept.jinja:45
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.create.jinja:47
@@ -2812,7 +2903,7 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.create.jinja:43
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.decline.jinja:45
 msgid "View the request at:"
-msgstr ""
+msgstr "Праглядзіце запыт па адрасе:"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.accept.jinja:48
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.create.jinja:51
@@ -2824,6 +2915,8 @@ msgid ""
 "This is an auto-generated message. To manage notifications, visit your "
 "account settings at: "
 msgstr ""
+"Гэта аўтаматычна створанае паведамленне. Каб кіраваць апавяшчэннямі, "
+"перайдзіце ў налады ўліковага запісу па адрасе:"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.accept.jinja:53
 #, python-brace-format
@@ -2831,11 +2924,13 @@ msgid ""
 "@{username} accepted the invitation the request for \"{community_title}\" to"
 " join as a subcommunity of \"{parent_community_title}\"."
 msgstr ""
+"@{username} прыняў запрашэнне «{community_title}» далучыцца да "
+"субсупольнасці «{parent_community_title}»."
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.create.jinja:20
 #, python-brace-format
 msgid "📬 Invitation to join the {parent_community_title} community"
-msgstr ""
+msgstr "📬 Запрашэнне далучыцца да суполкі {parent_community_title}"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.create.jinja:26
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.create.jinja:45
@@ -2844,13 +2939,15 @@ msgid ""
 "We would like to invite your community \"{community_title}\" to join as a "
 "subcommunity of \"{parent_community_title}\""
 msgstr ""
+"Мы хацелі б запрасіць вашу суполку \"{community_title}\" далучыцца да "
+"суполкі \"{parent_community_title}\""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.create.jinja:33
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.create.jinja:49
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.create.jinja:60
 #, python-brace-format
 msgid "This invitation will expire on {expires_at}."
-msgstr ""
+msgstr "Тэрмін дзеяння гэтага запрашэння скончыцца {expires_at}."
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.create.jinja:56
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.create.jinja:51
@@ -2859,6 +2956,8 @@ msgid ""
 "The community *{community_title}* has requested to join as a subcommunity of"
 " *{parent_community_title}*"
 msgstr ""
+"Супольнасць *{community_title}* папрасіла далучыцца ў якасці падсупольнасці "
+"*{parent_community_title}*"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.decline.jinja:21
 #, python-brace-format
@@ -2866,6 +2965,8 @@ msgid ""
 "⛔️ Subcommunity invitation declined for {community_title} to join the "
 "{parent_community_title} community"
 msgstr ""
+"⛔️ Запрашэнне субсупольнасці адхілена для {community_title} далучыцца да "
+"суполкі {parent_community_title}"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.decline.jinja:27
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.decline.jinja:43
@@ -2875,6 +2976,8 @@ msgid ""
 "@{username} declined the invitation for \"{community_title}\" to join as a "
 "subcommunity of \"{parent_community_title}\"."
 msgstr ""
+"@{username} адхіліў запрашэнне «{community_title}» далучыцца да "
+"субсупольнасці «{parent_community_title}»."
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.expire.jinja:18
 #, python-brace-format
@@ -2882,6 +2985,8 @@ msgid ""
 "⌛️ The invitation for {community_title} to join the "
 "'{parent_community_title}' community expired"
 msgstr ""
+"⌛️ Тэрмін дзеяння запрашэння для {community_title} далучыцца да суполкі "
+"'{parent_community_title}' скончыўся"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.expire.jinja:24
 #, python-brace-format
@@ -2889,6 +2994,8 @@ msgid ""
 "The invitation for '{community_title}' to join the "
 "'{parent_community_title}' community has expired."
 msgstr ""
+"Тэрмін дзеяння запрашэння для '{community_title}' далучыцца да суполкі "
+"'{parent_community_title}' скончыўся."
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.expire.jinja:39
 #, python-brace-format
@@ -2896,6 +3003,8 @@ msgid ""
 "The invitation for {community_title} to join the '{parent_community_title}' "
 "community has expired."
 msgstr ""
+"Тэрмін дзеяння запрашэння для {community_title} далучыцца да суполкі "
+"'{parent_community_title}' скончыўся."
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.expire.jinja:46
 #, python-brace-format
@@ -2903,6 +3012,8 @@ msgid ""
 "The invitation for *{community_title}* to join community "
 "*{parent_community_title}* has expired."
 msgstr ""
+"Тэрмін дзеяння запрашэння *{community_title}* далучыцца да суполкі "
+"*{parent_community_title}* скончыўся."
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.accept.jinja:21
 #, python-brace-format
@@ -2910,6 +3021,8 @@ msgid ""
 "✅ Subcommunity request accepted for \"{community_title}\" to join "
 "\"{parent_community_title}\""
 msgstr ""
+"✅ Запыт субсупольнасці прыняты для «{community_title}» на далучэнне да "
+"«{parent_community_title}»"
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.accept.jinja:27
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.accept.jinja:43
@@ -2920,6 +3033,8 @@ msgid ""
 "\"{community_title}\" to join as a subcommunity of "
 "\"{parent_community_title}\"."
 msgstr ""
+"Менеджэр суполкі @{username} прыняў запыт аб далучэнні «{community_title}» "
+"да субсупольнасці «{parent_community_title}»."
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.create.jinja:19
 #, python-brace-format
@@ -2927,6 +3042,8 @@ msgid ""
 "📬 Subcommunity request for \"{community_title}\" to join "
 "\"{parent_community_title}\""
 msgstr ""
+"📬 Запыт субсупольнасці для \"{community_title}\" далучыцца да "
+"\"{parent_community_title}\""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.create.jinja:25
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.create.jinja:41
@@ -2935,6 +3052,8 @@ msgid ""
 "The community \"{community_title}\" has requested to join as a subcommunity "
 "of \"{parent_community_title}\""
 msgstr ""
+"Супольнасць \"{community_title}\" папрасіла далучыцца да падсупольнасці "
+"\"{parent_community_title}\""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.decline.jinja:21
 #, python-brace-format
@@ -2942,6 +3061,8 @@ msgid ""
 "⛔️ Subcommunity request declined for \"{community_title}\" to join "
 "\"{parent_community_title}\""
 msgstr ""
+"⛔️ Запыт субсупольнасці адхілены для \"{community_title}\" далучыцца да "
+"\"{parent_community_title}\""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.decline.jinja:27
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.decline.jinja:43
@@ -2952,6 +3073,8 @@ msgid ""
 "\"{community_title}\" to join as a subcommunity of "
 "\"{parent_community_title}\"."
 msgstr ""
+"Менеджэр суполкі @{username} адхіліў запыт на далучэнне «{community_title}» "
+"да падсупольнасці «{parent_community_title}»."
 
 #: invenio_communities/views/communities.py:36
 msgid "Your community is publicly accessible and shows up in search results."
@@ -2972,7 +3095,7 @@ msgstr ""
 
 #: invenio_communities/views/communities.py:58
 msgid "Members-only"
-msgstr ""
+msgstr "Толькі для ўдзельнікаў"
 
 #: invenio_communities/views/communities.py:62
 msgid ""
@@ -2986,14 +3109,17 @@ msgid ""
 "All authenticated users can submit records to the community. If the "
 "community is restricted, then only members can submit records to it."
 msgstr ""
+"Усе аўтэнтыфікаваныя карыстальнікі могуць адпраўляць запісы ў супольнасць. "
+"Калі суполка абмежаваная, то толькі ўдзельнікі могуць адпраўляць у яе "
+"запісы."
 
 #: invenio_communities/views/communities.py:82
 msgid "Only members can submit records to the community."
-msgstr ""
+msgstr "Толькі ўдзельнікі могуць адпраўляць запісы ў суполку."
 
 #: invenio_communities/views/communities.py:88
 msgid "Review all submissions"
-msgstr ""
+msgstr "Праглядзіце ўсе заяўкі"
 
 #: invenio_communities/views/communities.py:91
 msgid "All submissions to the community must be reviewed."
@@ -3002,6 +3128,7 @@ msgstr "Усе матэрыялы, прапанаваныя ў гэтую суп
 #: invenio_communities/views/communities.py:94
 msgid "Allow curators, managers and owners to publish without review"
 msgstr ""
+"Дазволіць куратарам, менеджэрам і ўладальнікам публікаваць без рэцэнзавання"
 
 #: invenio_communities/views/communities.py:98
 msgid ""
@@ -3014,7 +3141,7 @@ msgstr ""
 
 #: invenio_communities/views/communities.py:102
 msgid "Allow all members to publish without review"
-msgstr ""
+msgstr "Дазволіць усім удзельнікам публікаваць без рэцэнзавання"
 
 #: invenio_communities/views/communities.py:106
 msgid ""
@@ -3040,19 +3167,19 @@ msgstr ""
 
 #: invenio_drafts_resources/resources/records/errors.py:33
 msgid "Redirecting..."
-msgstr ""
+msgstr "Перанакіраванне..."
 
 #: invenio_drafts_resources/services/records/service.py:112
 msgid "Records should be updated via their draft."
-msgstr ""
+msgstr "Запісы павінны быць абноўлены праз іх праект."
 
 #: invenio_drafts_resources/services/records/service.py:265
 msgid "Failed to fetch the record versions."
-msgstr ""
+msgstr "Не ўдалося атрымаць версіі запісу."
 
 #: invenio_drafts_resources/services/records/service.py:546
 msgid "Files support is not enabled."
-msgstr ""
+msgstr "Падтрымка файлаў не ўключана."
 
 #: invenio_drafts_resources/services/records/components/base.py:88
 #: invenio_drafts_resources/services/records/components/base.py:119
@@ -3092,7 +3219,7 @@ msgstr "Гэты запіс не мае файлаў."
 
 #: invenio_files_rest/admin.py:42
 msgid "Invalid location name."
-msgstr ""
+msgstr "Няправільная назва месцазнаходжання."
 
 #: invenio_files_rest/admin.py:70 invenio_files_rest/admin.py:197
 #: invenio_files_rest/admin.py:281
@@ -3137,7 +3264,7 @@ msgstr "Файл"
 
 #: invenio_files_rest/admin.py:282
 msgid "Fixity"
-msgstr ""
+msgstr "Фіксацыя"
 
 #: invenio_files_rest/admin.py:283
 msgid "Checked"
@@ -3145,7 +3272,7 @@ msgstr "Праверана"
 
 #: invenio_files_rest/admin.py:335
 msgid "Run fixity check"
-msgstr ""
+msgstr "Запусціце праверку фіксацыі"
 
 #: invenio_files_rest/admin.py:347
 msgid "Cannot find file instance."
@@ -3153,11 +3280,11 @@ msgstr "Не атрымліваецца знайсці асобнік файла
 
 #: invenio_files_rest/admin.py:351
 msgid "Fixity check(s) sent to queue."
-msgstr ""
+msgstr "Праверкі фіксацыі адпраўлены ў чаргу."
 
 #: invenio_files_rest/admin.py:356
 msgid "Failed to run fixity checks."
-msgstr ""
+msgstr "Не ўдалося запусціць праверкі выпраўлення."
 
 #: invenio_files_rest/admin.py:374
 msgid "Complete"
@@ -3169,22 +3296,22 @@ msgstr "Памер файла перавышае ліміт."
 
 #: invenio_files_rest/storage/base.py:44
 msgid "File is bigger than expected."
-msgstr ""
+msgstr "Файл большы, чым чакалася."
 
 #: invenio_files_rest/storage/base.py:56
 msgid "File is smaller than expected."
-msgstr ""
+msgstr "Файл меншы за чаканы."
 
 #: invenio_files_rest/storage/base.py:121
 #: invenio_files_rest/storage/base.py:152
 #, python-format
 msgid "Could not send file: %(error)s"
-msgstr ""
+msgstr "Не атрымалася адправіць файл: %(error)s"
 
 #: invenio_files_rest/storage/base.py:220
 #, python-format
 msgid "Could not compute checksum of file: %(error)s"
-msgstr ""
+msgstr "Не атрымалася вылічыць кантрольную суму файла: %(error)s"
 
 #: invenio_formatter/templates/invenio_formatter/macros/badges.html:14
 #: invenio_formatter/templates/semantic-ui/invenio_formatter/macros/badges.html:15
@@ -3220,23 +3347,23 @@ msgstr "Мова:"
 
 #: invenio_jobs/config.py:37
 msgid "Default"
-msgstr ""
+msgstr "Па змаўчанні"
 
 #: invenio_jobs/config.py:38
 msgid "Default queue"
-msgstr ""
+msgstr "Чарга па змаўчанні"
 
 #: invenio_jobs/config.py:42
 msgid "Low"
-msgstr ""
+msgstr "Нізкі"
 
 #: invenio_jobs/config.py:43
 msgid "Low priority queue"
-msgstr ""
+msgstr "Чарга з нізкім прыярытэтам"
 
 #: invenio_jobs/administration/jobs.py:71 invenio_jobs/config.py:57
 msgid "Jobs"
-msgstr ""
+msgstr "Праца"
 
 #: invenio_jobs/administration/jobs.py:73 invenio_jobs/config.py:61
 msgid "Last run"
@@ -3245,16 +3372,18 @@ msgstr "Апошні запуск"
 #: invenio_jobs/administration/jobs.py:74
 #: invenio_jobs/administration/jobs.py:99 invenio_jobs/config.py:65
 msgid "Started by"
-msgstr ""
+msgstr "Пачатак"
 
 #: invenio_jobs/administration/jobs.py:75 invenio_jobs/config.py:69
 msgid "Next run"
-msgstr ""
+msgstr "Наступны запуск"
 
 #: invenio_jobs/jobs.py:42
 msgid ""
 "YYYY-MM-DD HH:mm format. Leave empty to continue since last successful run."
 msgstr ""
+"Фармат ГГГГ-ММ-ДД ГГ:хв. Пакіньце пустым, каб працягнуць з апошняга "
+"паспяховага запуску."
 
 #: invenio_jobs/administration/jobs.py:43
 msgid "Schedule"
@@ -3262,7 +3391,7 @@ msgstr "Расклад"
 
 #: invenio_jobs/administration/jobs.py:49
 msgid "Configure and run"
-msgstr ""
+msgstr "Наладзіць і запусціць"
 
 #: invenio_jobs/administration/jobs.py:50
 msgid "Run now"
@@ -3270,59 +3399,59 @@ msgstr "Запусціць зараз"
 
 #: invenio_jobs/administration/jobs.py:96
 msgid "Run (ISO UTC)"
-msgstr ""
+msgstr "Бег (ISO UTC)"
 
 #: invenio_jobs/administration/jobs.py:97
 msgid "Duration"
-msgstr ""
+msgstr "Працягласць"
 
 #: invenio_jobs/administration/jobs.py:142
 msgid "A title of the job."
-msgstr ""
+msgstr "Назва працы."
 
 #: invenio_jobs/administration/jobs.py:147
 msgid "A short description about the job."
-msgstr ""
+msgstr "Кароткае апісанне працы."
 
 #: invenio_jobs/administration/jobs.py:151
 msgid "Queue"
-msgstr ""
+msgstr "Чарга"
 
 #: invenio_jobs/administration/jobs.py:152
 msgid "A queue for the job run."
-msgstr ""
+msgstr "Чарга на выкананне заданняў."
 
 #: invenio_jobs/administration/jobs.py:158
 msgid "Task"
-msgstr ""
+msgstr "Задача"
 
 #: invenio_jobs/administration/jobs.py:159
 msgid "A task for the job run."
-msgstr ""
+msgstr "Заданне для задання."
 
 #: invenio_jobs/services/config.py:167
 msgid "Timestamp"
-msgstr ""
+msgstr "Метка часу"
 
 #: invenio_jobs/services/errors.py:29
 #, python-brace-format
 msgid "Job with ID {id} does not exist."
-msgstr ""
+msgstr "Вакансія з ідэнтыфікатарам {id} не існуе."
 
 #: invenio_jobs/services/errors.py:38
 #, python-brace-format
 msgid "Run with ID {id} does not exist."
-msgstr ""
+msgstr "Запуск з ідэнтыфікатарам {id} не існуе."
 
 #: invenio_jobs/services/errors.py:40
 #, python-brace-format
 msgid "Run with ID {id} for job {job_id} does not exist."
-msgstr ""
+msgstr "Запуск з ідэнтыфікатарам {id} для задання {job_id} не існуе."
 
 #: invenio_jobs/services/errors.py:52
 #, python-brace-format
 msgid "You cannot change run status from {old} to {new}."
-msgstr ""
+msgstr "Вы не можаце змяніць стан выканання з {old} на {new}."
 
 #: invenio_notifications/ext.py:68
 #, python-format
@@ -3335,11 +3464,11 @@ msgstr "Апавяшчэнні"
 
 #: invenio_oaiserver/admin.py:56
 msgid "OAI-PMH"
-msgstr ""
+msgstr "ОАІ-ПМХ"
 
 #: invenio_oaiserver/admin.py:57
 msgid "Sets"
-msgstr ""
+msgstr "Наборы"
 
 #: invenio_oaiserver/models.py:33
 msgid "Identifier"
@@ -3347,19 +3476,19 @@ msgstr "Ідэнтыфікатар"
 
 #: invenio_oaiserver/models.py:34
 msgid "Identifier of the set."
-msgstr ""
+msgstr "Ідэнтыфікатар набору."
 
 #: invenio_oaiserver/models.py:42
 msgid "Long name"
-msgstr ""
+msgstr "Доўгае імя"
 
 #: invenio_oaiserver/models.py:43
 msgid "Long name of the set."
-msgstr ""
+msgstr "Доўгая назва набору."
 
 #: invenio_oaiserver/models.py:54
 msgid "Description of the set."
-msgstr ""
+msgstr "Апісанне набору."
 
 #: invenio_oaiserver/models.py:63
 msgid "Search pattern"
@@ -3371,60 +3500,62 @@ msgstr "Шаблон пошуку для падбору запісаў"
 
 #: invenio_oaiserver/models.py:73
 msgid "System created"
-msgstr ""
+msgstr "Сістэма створана"
 
 #: invenio_oaiserver/models.py:74
 msgid "System created set"
-msgstr ""
+msgstr "Набор, створаны сістэмай"
 
 #: invenio_oaiserver/models.py:83
 msgid "Updating spec is not allowed."
-msgstr ""
+msgstr "Абнаўленне спецыфікацыі не дазваляецца."
 
 #: invenio_oaiserver/percolator.py:141
 msgid ""
 "Either documents or (document_search_ids and document_search_indices) must "
 "be specified."
 msgstr ""
+"Неабходна ўказаць дакументы або (ідэнтыфікатары_пошуку_дакументаў і "
+"індэксы_пошуку_дакументаў)."
 
 #: invenio_oaiserver/verbs.py:33
 msgid "metadataPrefix does not exist"
-msgstr ""
+msgstr "metadataPrefix не існуе"
 
 #: invenio_oaiserver/verbs.py:93
 #, python-format
 msgid "This is not a valid OAI-PMH verb:%(verb)s"
-msgstr ""
+msgstr "Гэта недапушчальны дзеяслоў OAI-PMH:%(verb)s"
 
 #: invenio_oaiserver/verbs.py:99
 msgid "Date \"from\" must be before \"until\"."
-msgstr ""
+msgstr "Дата \"з\" павінна быць перад \"да\"."
 
 #: invenio_oaiserver/verbs.py:169
 msgid "You have passed too many arguments."
-msgstr ""
+msgstr "Вы перадалі занадта шмат аргументаў."
 
 #: invenio_oauth2server/admin.py:69
 msgid "OAuth Applications"
-msgstr ""
+msgstr "Прыкладання OAuth"
 
 #: invenio_oauth2server/admin.py:78
 msgid "OAuth Application Tokens"
-msgstr ""
+msgstr "Токены прыкладання OAuth"
 
 #: invenio_oauth2server/ext.py:348
 #, python-format
 msgid "%(icon)s Applications"
-msgstr ""
+msgstr "%(icon)s Прыкладанні"
 
 #: invenio_oauth2server/forms.py:104
 #, python-format
 msgid "Invalid redirect URIs: %(urls)s"
-msgstr ""
+msgstr "Няправільныя URI перанакіравання: %(urls)s"
 
 #: invenio_oauth2server/forms.py:136
 msgid "Redirect URIs (one per line)"
-msgstr ""
+msgstr "URI перанакіравання (адзін у радку)"
 
 #: invenio_oauth2server/forms.py:138
 msgid ""
@@ -3432,10 +3563,13 @@ msgid ""
 " URLs. HTTPS must be used for all hosts except localhost (for testing "
 "purposes)."
 msgstr ""
+"Адзін URI перанакіравання на радок. Гэта URL-адрас зваротнага выкліку "
+"аўтарызацыі вашага прыкладання. HTTPS павінен выкарыстоўвацца для ўсіх "
+"хастоў, акрамя лакальнага (для тэставання)."
 
 #: invenio_oauth2server/forms.py:156
 msgid "Client type"
-msgstr ""
+msgstr "Тып кліента"
 
 #: invenio_oauth2server/forms.py:158
 msgid ""
@@ -3444,26 +3578,31 @@ msgid ""
 "application cannot (e.g. a browser-based JavaScript application). If you "
 "select public, your application MUST validate the redirect URI."
 msgstr ""
+"Выберыце канфідэнцыяльны, калі ваша прыкладанне можа захоўваць "
+"канфідэнцыяльнасць выдадзенага кліента (напрыклад, вэб-прыкладанне), "
+"выберыце агульнадаступны, калі ваша прыкладанне не можа (напрыклад, "
+"браўзернае прыкладанне JavaScript). Калі вы выбіраеце агульнадаступны, ваша "
+"прыкладанне ПАВІННА праверыць URI перанакіравання."
 
 #: invenio_oauth2server/forms.py:165
 msgid "Confidential"
-msgstr ""
+msgstr "Канфідэнцыяльна"
 
 #: invenio_oauth2server/forms.py:175
 msgid "Token name"
-msgstr ""
+msgstr "Назва лексемы"
 
 #: invenio_oauth2server/forms.py:176
 msgid "Name of personal access token."
-msgstr ""
+msgstr "Імя асабістага токена доступу."
 
 #: invenio_oauth2server/forms.py:180
 msgid "The name must be less than 40 characters long."
-msgstr ""
+msgstr "Імя павінна быць менш за 40 сімвалаў."
 
 #: invenio_oauth2server/forms.py:186
 msgid "Scopes"
-msgstr ""
+msgstr "Сферы прыцэла"
 
 #: invenio_oauth2server/forms.py:190
 msgid ""
@@ -3471,26 +3610,29 @@ msgid ""
 "token works just like a normal OAuth  access token for authentication "
 "against the API."
 msgstr ""
+"Вобласці прызначаюць дазволы вашаму персанальнаму маркеру доступу. "
+"Персанальны маркер доступу працуе гэтак жа, як і звычайны маркер доступу "
+"OAuth для аўтэнтыфікацыі супраць API."
 
 #: invenio_oauth2server/models.py:122
 msgid "Name of application (displayed to users)."
-msgstr ""
+msgstr "Назва прыкладання (адлюстроўваецца карыстальнікам)."
 
 #: invenio_oauth2server/models.py:134
 msgid "Optional. Description of the application (displayed to users)."
-msgstr ""
+msgstr "Дадаткова. Апісанне прыкладання (паказваецца карыстальнікам)."
 
 #: invenio_oauth2server/models.py:143
 msgid "Website URL"
-msgstr ""
+msgstr "URL вэб-сайта"
 
 #: invenio_oauth2server/models.py:144
 msgid "URL of your application (displayed to users)."
-msgstr ""
+msgstr "URL вашага прыкладання (адлюстроўваецца карыстальнікам)."
 
 #: invenio_oauth2server/scopes.py:19
 msgid "Allow access to email address (read-only)."
-msgstr ""
+msgstr "Дазволіць доступ да адраса электроннай пошты (толькі для чытання)."
 
 #: invenio_oauth2server/templates/invenio_oauth2server/authorize.html:19
 #: invenio_oauth2server/templates/invenio_oauth2server/authorize.html:20
@@ -3499,7 +3641,7 @@ msgstr ""
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/authorize.html:21
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/authorize.html:66
 msgid "Authorize application"
-msgstr ""
+msgstr "Аўтарызаваць заяўку"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/authorize.html:21
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/authorize.html:23
@@ -3508,34 +3650,36 @@ msgid ""
 "Application '%(client_name)s' by '%(client_user)s' wants permission to "
 "access your '%(current_user)s' account."
 msgstr ""
+"Праграма '%(client_name)s' ад '%(client_user)s' патрабуе дазволу на доступ "
+"да вашага ўліковага запісу '%(current_user)s'."
 
 #: invenio_oauth2server/templates/invenio_oauth2server/authorize.html:28
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/token_permission_view.html:30
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/authorize.html:34
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_permission_view.html:26
 msgid "Review permissions"
-msgstr ""
+msgstr "Агляд дазволаў"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/authorize.html:37
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/token_permission_view.html:39
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/authorize.html:47
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_permission_view.html:39
 msgid "No permissions granted."
-msgstr ""
+msgstr "Няма дазволаў."
 
 #: invenio_oauth2server/templates/invenio_oauth2server/authorize.html:44
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/token_permission_view.html:44
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/authorize.html:53
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_permission_view.html:44
 msgid "Application"
-msgstr ""
+msgstr "Ужыванне"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/authorize.html:47
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/token_permission_view.html:47
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/authorize.html:56
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_permission_view.html:47
 msgid "Visit application website"
-msgstr ""
+msgstr "Наведайце вэб-сайт прыкладання"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/authorize.html:60
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/authorize.html:67
@@ -3547,7 +3691,7 @@ msgstr "Адхіліць"
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/errors.html:17
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/errors.html:20
 msgid "Invalid authorization request"
-msgstr ""
+msgstr "Няправільны запыт аўтарызацыі"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/errors.html:24
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/errors.html:22
@@ -3556,6 +3700,8 @@ msgid ""
 "The service that redirected your here made an invalid authorization request "
 "(error code: %(x_error)s)."
 msgstr ""
+"Служба, якая перанакіравала вас сюды, зрабіла несапраўдны запыт аўтарызацыі "
+"(код памылкі: %(x_error)s)."
 
 #: invenio_oauth2server/templates/invenio_oauth2server/errors.html:31
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/errors.html:28
@@ -3565,7 +3711,7 @@ msgstr "Забярыце мяне адсюль!"
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_new.html:17
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_new.html:17
 msgid "New OAuth Application"
-msgstr ""
+msgstr "Новае прыкладанне OAuth"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_new.html:25
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/token_new.html:26
@@ -3582,27 +3728,27 @@ msgstr "Зарэгістравацца"
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:17
 #, python-format
 msgid "Application / %(client_name)s"
-msgstr ""
+msgstr "Заяўка / %(client_name)s"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:22
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:28
 msgid "Client ID"
-msgstr ""
+msgstr "ID кліента"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:23
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:31
 msgid "Client Secret"
-msgstr ""
+msgstr "Сакрэт кліента"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:24
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:33
 msgid "Do not share the client secret with anyone!"
-msgstr ""
+msgstr "Нікому не паведамляйце сакрэт кліента!"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:30
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:40
 msgid "Reset client secret"
-msgstr ""
+msgstr "Скінуць сакрэт кліента"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:47
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/token_view.html:48
@@ -3621,12 +3767,12 @@ msgstr "Захаваць"
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:55
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:74
 msgid "OAuth 2.0 Endpoints"
-msgstr ""
+msgstr "Канчатковыя кропкі OAuth 2.0"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:59
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:79
 msgid "Authorize URL (GET)"
-msgstr ""
+msgstr "Аўтарызаваць URL (GET)"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:62
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:86
@@ -3636,14 +3782,14 @@ msgstr "Параметры запыту"
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:69
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:92
 msgid "example request"
-msgstr ""
+msgstr "прыклад запыту"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:72
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:89
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:94
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:114
 msgid "required, use"
-msgstr ""
+msgstr "патрабуецца, выкарыст"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:73
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:87
@@ -3652,32 +3798,32 @@ msgstr ""
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:112
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:113
 msgid "required"
-msgstr ""
+msgstr "патрабуецца"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:74
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:96
 msgid "required, space separate list of scopes"
-msgstr ""
+msgstr "патрабуецца, прабел асобны спіс абласцей"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:75
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:97
 msgid "required, URL encoded"
-msgstr ""
+msgstr "патрабуецца, URL закадаваны"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:76
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:98
 msgid "recommended, for CSRF protection"
-msgstr ""
+msgstr "рэкамендуецца, для абароны CSRF"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:83
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:104
 msgid "Access token URL (POST)"
-msgstr ""
+msgstr "URL маркера доступу (POST)"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:85
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:110
 msgid "Request body parameters:"
-msgstr ""
+msgstr "Параметры цела запыту:"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:90
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/client_view.html:91
@@ -3688,22 +3834,22 @@ msgstr ""
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:117
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:118
 msgid "required for grant_type"
-msgstr ""
+msgstr "патрабуецца для grant_type"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:17
 msgid "Developer Applications"
-msgstr ""
+msgstr "Прыкладання для распрацоўшчыкаў"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:18
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/index.html:18
 msgid "New application"
-msgstr ""
+msgstr "Новае прыкладанне"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:25
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/index.html:24
 #, python-format
 msgid "You have registered these applications to use the %(site_name)s API:"
-msgstr ""
+msgstr "Вы зарэгістравалі гэтыя праграмы для выкарыстання %(site_name)s API:"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:36
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/index.html:36
@@ -3712,22 +3858,26 @@ msgid ""
 "You have not yet registered any applications. Click the 'New application' "
 "button to create an application to access the %(site_name)s API."
 msgstr ""
+"Вы яшчэ не зарэгістравалі ніякіх прыкладанняў. Націсніце кнопку «Новае "
+"прыкладанне», каб стварыць прыкладанне для доступу да %(site_name)s API."
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:41
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/index.html:42
 msgid "Personal access tokens"
-msgstr ""
+msgstr "Асабістыя токены доступу"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:42
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/index.html:43
 msgid "New token"
-msgstr ""
+msgstr "Новы жэтон"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:49
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/index.html:50
 #, python-format
 msgid "Following are personal tokens used to access the %(site_name)s API:"
 msgstr ""
+"Ніжэй прыведзены асабістыя токены, якія выкарыстоўваюцца для доступу да "
+"%(site_name)s API:"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:60
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/index.html:63
@@ -3735,48 +3885,50 @@ msgid ""
 "You have not yet created any personal access tokens. Click the 'New token' "
 "button to create a personal access token."
 msgstr ""
+"Вы яшчэ не стварылі асабістых маркераў доступу. Націсніце кнопку «Новы "
+"маркер», каб стварыць асабісты маркер доступу."
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:65
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/index.html:70
 msgid "Authorized applications"
-msgstr ""
+msgstr "Аўтарызаваныя прыкладанні"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:70
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/index.html:75
 msgid "You have granted the following application access to your account:"
-msgstr ""
+msgstr "Вы далі наступным праграмам доступ да вашага ўліковага запісу:"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/index.html:84
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/index.html:96
 msgid ""
 "You have not yet granted any external applications access to your account."
-msgstr ""
+msgstr "Вы яшчэ не далі вонкавым праграмам доступ да вашага ўліковага запісу."
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/token_new.html:18
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_new.html:18
 msgid "New personal access token"
-msgstr ""
+msgstr "Новы асабісты маркер доступу"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/token_permission_view.html:17
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_permission_view.html:17
 #, python-format
 msgid "Authorized application: %(client_name)s"
-msgstr ""
+msgstr "Аўтарызаванае прымяненне: %(client_name)s"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/token_view.html:17
 #, python-format
 msgid "Personal access token / %(name)s"
-msgstr ""
+msgstr "Асабісты токен доступу / %(name)s"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/token_view.html:24
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_view.html:24
 msgid "Access token"
-msgstr ""
+msgstr "Маркер доступу"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/token_view.html:26
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_view.html:29
 msgid "Please copy the personal access token now. You won't see it again!"
-msgstr ""
+msgstr "Скапіруйце асабісты маркер доступу. Больш не ўбачыш!"
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/token_view.html:29
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_view.html:34
@@ -3784,6 +3936,8 @@ msgid ""
 "Do not share this personal access token. It gives full access to your "
 "account."
 msgstr ""
+"Не дзяліцеся гэтым асабістым маркерам доступу. Гэта дае поўны доступ да "
+"вашага ўліковага запісу."
 
 #: invenio_oauth2server/templates/invenio_oauth2server/settings/token_view.html:40
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_view.html:44
@@ -3791,18 +3945,21 @@ msgid ""
 "If you've lost or forgotten this token please create a new one. Be aware "
 "that any scripts or applications using this token will need to be updated."
 msgstr ""
+"Калі вы згубілі або забыліся гэты токен, калі ласка, стварыце новы. Майце на"
+" ўвазе, што любыя сцэнарыі або прыкладанні, якія выкарыстоўваюць гэты токен,"
+" павінны быць абноўлены."
 
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_new.html:19
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:20
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_new.html:20
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_view.html:19
 msgid "Applications"
-msgstr ""
+msgstr "Прыкладанні"
 
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:18
 #, python-format
 msgid "%(client_name)s"
-msgstr ""
+msgstr "%(client_name)s"
 
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/client_view.html:56
 msgid "Application settings"
@@ -3810,81 +3967,85 @@ msgstr "Налады прыкладання"
 
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/index.html:17
 msgid "Developer applications"
-msgstr ""
+msgstr "Прыкладання для распрацоўшчыкаў"
 
 #: invenio_oauth2server/templates/semantic-ui/invenio_oauth2server/settings/token_view.html:17
 #, python-format
 msgid "%(name)s"
-msgstr ""
+msgstr "%(name)s"
 
 #: invenio_oauthclient/admin.py:85
 msgid "ID Remote Account"
-msgstr ""
+msgstr "Аддалены ўліковы запіс ID"
 
 #: invenio_oauthclient/admin.py:93 invenio_oauthclient/ext.py:260
 #: invenio_oauthclient/templates/invenio_oauthclient/settings/index.html:12
 #: invenio_oauthclient/templates/semantic-ui/invenio_oauthclient/settings/index.html:12
 msgid "Linked accounts"
-msgstr ""
+msgstr "Звязаныя акаўнты"
 
 #: invenio_oauthclient/admin.py:101
 msgid "Linked account tokens"
-msgstr ""
+msgstr "Звязаныя токены акаўнта"
 
 #: invenio_oauthclient/ext.py:250
 #, python-format
 msgid "%(icon)s Linked accounts"
-msgstr ""
+msgstr "%(icon)s Звязаныя ўліковыя запісы"
 
 #: invenio_oauthclient/contrib/cern.py:410
 #, python-format
 msgid "Identity class %(identity_class)s is not one of [%(valid_identities)s]"
 msgstr ""
+"Клас ідэнтыфікацыі %(identity_class)s не з'яўляецца адным з "
+"[%(valid_identities)s]"
 
 #: invenio_oauthclient/contrib/cern.py:441
 #: invenio_oauthclient/contrib/cern_openid.py:305
 msgid "CERN account not allowed."
-msgstr ""
+msgstr "Уліковы запіс CERN забаронены."
 
 #: invenio_oauthclient/contrib/cern_openid.py:278
 #, python-format
 msgid "User roles %(cern_roles)s are not one of %(valid_roles)s"
-msgstr ""
+msgstr "Ролі карыстальніка %(cern_roles)s не адносяцца да %(valid_roles)s"
 
 #: invenio_oauthclient/contrib/github.py:110
 msgid "Software collaboration platform."
-msgstr ""
+msgstr "Праграмная платформа для супрацоўніцтва."
 
 #: invenio_oauthclient/contrib/github.py:265
 #: invenio_oauthclient/contrib/github.py:287
 msgid "Application mis-configuration in GitHub"
-msgstr ""
+msgstr "Няправільная канфігурацыя прыкладання ў GitHub"
 
 #: invenio_oauthclient/contrib/globus.py:95
 msgid "Globus"
-msgstr ""
+msgstr "Глобус"
 
 #: invenio_oauthclient/contrib/globus.py:96
 msgid "Research data management simplified."
-msgstr ""
+msgstr "Спрошчанае кіраванне дадзенымі даследаванняў."
 
 #: invenio_oauthclient/contrib/globus.py:168
 msgid "Application mis-configuration in Globus"
-msgstr ""
+msgstr "Няправільная налада праграмы ў Globus"
 
 #: invenio_oauthclient/contrib/globus.py:203
 msgid "Failed to fetch user id, likely server mis-configuration"
 msgstr ""
+"Не ўдалося атрымаць ідэнтыфікатар карыстальніка, верагодна, няправільная "
+"канфігурацыя сервера"
 
 #: invenio_oauthclient/contrib/openaire_aai.py:105
 #: invenio_oauthclient/contrib/openaire_aai.py:170
 msgid "OpenAIRE"
-msgstr ""
+msgstr "OpenAIRE"
 
 #: invenio_oauthclient/contrib/openaire_aai.py:106
 #: invenio_oauthclient/contrib/openaire_aai.py:171
 msgid "Open Science Services."
-msgstr ""
+msgstr "Адкрытыя навуковыя службы."
 
 #: invenio_oauthclient/contrib/orcid.py:113
 msgid "ORCID"
@@ -3892,7 +4053,7 @@ msgstr "ORCID"
 
 #: invenio_oauthclient/contrib/orcid.py:114
 msgid "Connecting Research and Researchers."
-msgstr ""
+msgstr "Падключэнне даследаванняў і даследчыкаў."
 
 #: invenio_oauthclient/contrib/keycloak/helpers.py:32
 #, python-format
@@ -3900,55 +4061,57 @@ msgid ""
 "Invalid app name %(app_name)s. It should only contain letters, numbers, "
 "dashes and underscores"
 msgstr ""
+"Няправільная назва праграмы %(app_name)s. Ён павінен утрымліваць толькі "
+"літары, лічбы, працяжнікі і сімвалы падкрэслівання"
 
 #: invenio_oauthclient/handlers/rest.py:91
 #: invenio_oauthclient/handlers/token.py:71
 #: invenio_oauthclient/handlers/ui.py:242
 msgid "Authorization with remote service failed."
-msgstr ""
+msgstr "Аўтарызацыя з дыстанцыйнай службай не атрымалася."
 
 #: invenio_oauthclient/handlers/rest.py:99
 #: invenio_oauthclient/handlers/ui.py:65
 msgid "You rejected the authentication request."
-msgstr ""
+msgstr "Вы адхілілі запыт аўтэнтыфікацыі."
 
 #: invenio_oauthclient/handlers/rest.py:103
 #: invenio_oauthclient/handlers/ui.py:60
 msgid "External service is already linked to another account."
-msgstr ""
+msgstr "Знешні сэрвіс ужо звязаны з іншым уліковым запісам."
 
 #: invenio_oauthclient/handlers/rest.py:113
 msgid "Unauthorized."
-msgstr ""
+msgstr "Несанкцыянаваны."
 
 #: invenio_oauthclient/handlers/rest.py:120
 #: invenio_oauthclient/handlers/rest.py:290
 msgid "Successfully signed up."
-msgstr ""
+msgstr "Паспяхова зарэгістраваны."
 
 #: invenio_oauthclient/handlers/rest.py:129
 msgid "Token not found."
-msgstr ""
+msgstr "Токен не знойдзены."
 
 #: invenio_oauthclient/handlers/rest.py:136
 msgid "Could not create token for user."
-msgstr ""
+msgstr "Не атрымалася стварыць маркер для карыстальніка."
 
 #: invenio_oauthclient/handlers/rest.py:216
 msgid "Successfully authorized."
-msgstr ""
+msgstr "Паспяхова аўтарызаваны."
 
 #: invenio_oauthclient/handlers/rest.py:246
 msgid "Successfully disconnected."
-msgstr ""
+msgstr "Паспяхова адключана."
 
 #: invenio_oauthclient/handlers/token.py:62
 msgid "User rejected request."
-msgstr ""
+msgstr "Карыстальнік адхіліў запыт."
 
 #: invenio_oauthclient/handlers/token.py:75
 msgid "Bad OAuth authorized request"
-msgstr ""
+msgstr "Няправільны аўтарызаваны запыт OAuth"
 
 #: invenio_oauthclient/handlers/ui.py:157
 #, python-format
@@ -3956,6 +4119,9 @@ msgid ""
 "A confirmation email has already been sent to %(email)s. Didn't receive it? "
 "Click <strong><a href=\"%(url)s\">here</a></strong> to resend it."
 msgstr ""
+"Электронны ліст з пацвярджэннем ужо адпраўлены на %(email)s. Не атрымалі? "
+"Націсніце <strong><a href=\"%(url)s\">тут</a></strong>, каб адправіць яго "
+"паўторна."
 
 #: invenio_oauthclient/handlers/utils.py:126
 #, python-format
@@ -3963,6 +4129,8 @@ msgid ""
 "Error while syncing roles: A managed role with id: %(group_id)s already "
 "exists"
 msgstr ""
+"Памылка падчас сінхранізацыі роляў: кіраваная роля з ідэнтыфікатарам: "
+"%(group_id)s ужо існуе"
 
 #: invenio_oauthclient/handlers/utils.py:136
 #, python-format
@@ -3970,6 +4138,8 @@ msgid ""
 "Error while syncing roles: A managed role with name: %(group_name)s already "
 "exists"
 msgstr ""
+"Памылка падчас сінхранізацыі роляў: кіраваная роля з імем: %(group_name)s "
+"ужо існуе"
 
 #: invenio_oauthclient/templates/invenio_oauthclient/_macros.html:25
 #: invenio_oauthclient/templates/semantic-ui/invenio_oauthclient/_macros.html:60
@@ -3986,7 +4156,7 @@ msgstr "АБО"
 #: invenio_oauthclient/templates/semantic-ui/invenio_oauthclient/signup.html:29
 #, python-format
 msgid "Sign-up with %(title)s!"
-msgstr ""
+msgstr "Зарэгіструйцеся ў %(title)s!"
 
 #: invenio_oauthclient/templates/invenio_oauthclient/signup.html:25
 #: invenio_oauthclient/templates/semantic-ui/invenio_oauthclient/signup.html:32
@@ -3994,11 +4164,13 @@ msgid ""
 "Fill in your details to complete your registration. You only have to do this"
 " once."
 msgstr ""
+"Запоўніце свае дадзеныя, каб завяршыць рэгістрацыю. Вы павінны зрабіць гэта "
+"толькі адзін раз."
 
 #: invenio_oauthclient/templates/invenio_oauthclient/signup.html:33
 #: invenio_oauthclient/templates/semantic-ui/invenio_oauthclient/signup.html:45
 msgid "Complete registration"
-msgstr ""
+msgstr "Завершыць рэгістрацыю"
 
 #: invenio_oauthclient/templates/invenio_oauthclient/settings/index.html:20
 #: invenio_oauthclient/templates/semantic-ui/invenio_oauthclient/settings/index.html:21
@@ -4007,16 +4179,18 @@ msgid ""
 "Tired of entering password for %(sitename)s every time you sign in? Set up "
 "single sign-on with one or more of the services below:"
 msgstr ""
+"Надакучыла ўводзіць пароль для %(sitename)s кожны раз пры ўваходзе? "
+"Наладзьце адзіны ўваход з адной або некалькімі службамі ніжэй:"
 
 #: invenio_oauthclient/templates/invenio_oauthclient/settings/index.html:31
 #: invenio_oauthclient/templates/semantic-ui/invenio_oauthclient/settings/index.html:53
 msgid "Disconnect"
-msgstr ""
+msgstr "Адключыцца"
 
 #: invenio_oauthclient/templates/invenio_oauthclient/settings/index.html:33
 #: invenio_oauthclient/templates/semantic-ui/invenio_oauthclient/settings/index.html:62
 msgid "Connect"
-msgstr ""
+msgstr "Злучыцца"
 
 #: invenio_pages/administration/views/pages.py:66 invenio_pages/config.py:36
 msgid "URL"
@@ -4080,23 +4254,23 @@ msgstr "Прагляд"
 
 #: invenio_pidstore/admin.py:66
 msgid "PID Type"
-msgstr ""
+msgstr "Тып PID"
 
 #: invenio_pidstore/admin.py:67
 msgid "PID"
-msgstr ""
+msgstr "PID"
 
 #: invenio_pidstore/admin.py:68
 msgid "Provider"
-msgstr ""
+msgstr "Правайдэр"
 
 #: invenio_pidstore/admin.py:70
 msgid "Object Type"
-msgstr ""
+msgstr "Тып аб'екта"
 
 #: invenio_pidstore/admin.py:71 invenio_pidstore/admin.py:77
 msgid "Object UUID"
-msgstr ""
+msgstr "UUID аб'екта"
 
 #: invenio_pidstore/models.py:38
 msgid "New"
@@ -4104,15 +4278,15 @@ msgstr "Новы"
 
 #: invenio_pidstore/models.py:39
 msgid "Reserved"
-msgstr ""
+msgstr "Зарэзерваваны"
 
 #: invenio_pidstore/models.py:40
 msgid "Registered"
-msgstr ""
+msgstr "Зарэгістраваны"
 
 #: invenio_pidstore/models.py:41
 msgid "Redirected"
-msgstr ""
+msgstr "Перанакіраваны"
 
 #: invenio_previewer/extensions/ipynb.py:38
 msgid "Error: Not a ipynb/json file"
@@ -4155,12 +4329,12 @@ msgstr "Нажаль, мы не можам зрабіць прадпрагляд
 #: invenio_previewer/templates/invenio_previewer/pdfjs.html:31
 #: invenio_previewer/templates/semantic-ui/invenio_previewer/pdfjs.html:31
 msgid "Thumbnails"
-msgstr ""
+msgstr "Эскізы"
 
 #: invenio_previewer/templates/invenio_previewer/pdfjs.html:34
 #: invenio_previewer/templates/semantic-ui/invenio_previewer/pdfjs.html:34
 msgid "Document Outline"
-msgstr ""
+msgstr "Схема дакумента"
 
 #: invenio_previewer/templates/invenio_previewer/pdfjs.html:49
 #: invenio_previewer/templates/semantic-ui/invenio_previewer/pdfjs.html:49
@@ -4247,7 +4421,7 @@ msgstr "Круціць супраць гадзіннікавай стрэлкі"
 #: invenio_previewer/templates/invenio_previewer/pdfjs.html:103
 #: invenio_previewer/templates/semantic-ui/invenio_previewer/pdfjs.html:103
 msgid "Enable hand tool"
-msgstr ""
+msgstr "Уключыць ручной інструмент"
 
 #: invenio_previewer/templates/invenio_previewer/pdfjs.html:108
 #: invenio_previewer/templates/invenio_previewer/pdfjs.html:109
@@ -4446,7 +4620,7 @@ msgstr "OAI ID"
 #: invenio_rdm_records/config.py:427 invenio_rdm_records/config.py:437
 #: tests/conftest.py:291
 msgid "Concept DOI"
-msgstr ""
+msgstr "Канцэпцыя DOI"
 
 #: invenio_rdm_records/config.py:71 invenio_rdm_records/config.py:100
 msgid "ISNI"
@@ -4474,7 +4648,7 @@ msgstr "Bibcode"
 
 #: invenio_rdm_records/config.py:85
 msgid "Crossref Funder ID"
-msgstr ""
+msgstr "ID фундатара Crossref"
 
 #: invenio_rdm_records/config.py:90
 msgid "EAN13"
@@ -4490,7 +4664,7 @@ msgstr "GRID"
 
 #: invenio_rdm_records/config.py:94
 msgid "Handle"
-msgstr ""
+msgstr "Ручка"
 
 #: invenio_rdm_records/config.py:98
 msgid "IGSN"
@@ -4582,7 +4756,7 @@ msgstr "Ваша спасылка для агульнага доступу са�
 
 #: invenio_rdm_records/administration/views/oai.py:29
 msgid "OAI-PMH Sets"
-msgstr ""
+msgstr "Наборы OAI-PMH"
 
 #: invenio_rdm_records/administration/views/oai.py:42
 #: invenio_rdm_records/administration/views/oai.py:83
@@ -4593,7 +4767,7 @@ msgstr "Пошукавы запыт"
 
 #: invenio_rdm_records/administration/views/oai.py:63
 msgid "Edit OAI-PMH set"
-msgstr ""
+msgstr "Рэдагаваць набор OAI-PMH"
 
 #: invenio_rdm_records/administration/views/oai.py:71
 #: invenio_rdm_records/administration/views/oai.py:111
@@ -4619,16 +4793,16 @@ msgstr ""
 
 #: invenio_rdm_records/administration/views/oai.py:103
 msgid "Create OAI-PMH set"
-msgstr ""
+msgstr "Стварыце набор OAI-PMH"
 
 #: invenio_rdm_records/administration/views/oai.py:140
 msgid "OAI-PMH Details"
-msgstr ""
+msgstr "Падрабязнасці OAI-PMH"
 
 #: invenio_rdm_records/contrib/codemeta/custom_fields.py:36
 #: invenio_rdm_records/contrib/meeting/custom_fields.py:47
 msgid "You must provide a valid URL."
-msgstr ""
+msgstr "Вы павінны ўказаць сапраўдны URL."
 
 #: invenio_rdm_records/contrib/codemeta/custom_fields.py:54
 msgid "Software"
@@ -4636,11 +4810,11 @@ msgstr "Праграмнае забеспячэнне"
 
 #: invenio_rdm_records/contrib/codemeta/custom_fields.py:61
 msgid "Repository URL"
-msgstr ""
+msgstr "URL рэпазітара"
 
 #: invenio_rdm_records/contrib/codemeta/custom_fields.py:63
 msgid "URL or link where the code repository is hosted."
-msgstr ""
+msgstr "URL-адрас або спасылка, дзе знаходзіцца сховішча кода."
 
 #: invenio_rdm_records/contrib/codemeta/custom_fields.py:70
 #: invenio_rdm_records/contrib/codemeta/custom_fields.py:111
@@ -4649,23 +4823,23 @@ msgstr "Мова праграмавання"
 
 #: invenio_rdm_records/contrib/codemeta/custom_fields.py:72
 msgid "Repository's programming language."
-msgstr ""
+msgstr "Мова праграмавання рэпазітара."
 
 #: invenio_rdm_records/contrib/codemeta/custom_fields.py:73
 msgid "e.g. Python ..."
-msgstr ""
+msgstr "напр. Python..."
 
 #: invenio_rdm_records/contrib/codemeta/custom_fields.py:85
 msgid "Development Status"
-msgstr ""
+msgstr "Статус распрацоўкі"
 
 #: invenio_rdm_records/contrib/codemeta/custom_fields.py:86
 msgid "Repository status"
-msgstr ""
+msgstr "Статус рэпазітара"
 
 #: invenio_rdm_records/contrib/codemeta/custom_fields.py:88
 msgid "Repository current status."
-msgstr ""
+msgstr "Бягучы стан сховішча."
 
 #: invenio_rdm_records/contrib/codemeta/custom_fields.py:101
 msgid "Development status"
@@ -4677,11 +4851,11 @@ msgstr "Калі ласка, увядзіце валідны ISBN."
 
 #: invenio_rdm_records/contrib/imprint/custom_fields.py:72
 msgid "Book / Report / Conference proceedings"
-msgstr ""
+msgstr "Кніга / Даклад / Матэрыялы канферэнцыі"
 
 #: invenio_rdm_records/contrib/imprint/custom_fields.py:79
 msgid "Imprint (Book, Report, or Conference proceedings)"
-msgstr ""
+msgstr "Выходныя дадзеныя (кніга, даклад або матэрыялы канферэнцыі)"
 
 #: invenio_rdm_records/contrib/imprint/custom_fields.py:81
 #: invenio_rdm_records/contrib/meeting/custom_fields.py:119
@@ -4709,11 +4883,12 @@ msgstr ""
 
 #: invenio_rdm_records/contrib/imprint/custom_fields.py:91
 msgid "Book, report, or proceedings title"
-msgstr ""
+msgstr "Назва кнігі, даклада або матэрыялу"
 
 #: invenio_rdm_records/contrib/imprint/custom_fields.py:94
 msgid "Title of the book, report, or proceedings which this upload is part of"
 msgstr ""
+"Назва кнігі, даклада або матэрыялаў, часткай якіх з'яўляецца гэтая загрузка"
 
 #: invenio_rdm_records/contrib/imprint/custom_fields.py:98
 msgid "Pagination"
@@ -4729,11 +4904,11 @@ msgstr "Рэдакцыя"
 
 #: invenio_rdm_records/contrib/imprint/custom_fields.py:104
 msgid "e.g. 3"
-msgstr ""
+msgstr "напр. 3"
 
 #: invenio_rdm_records/contrib/imprint/custom_fields.py:105
 msgid "The edition of the book"
-msgstr ""
+msgstr "Выданне кнігі"
 
 #: invenio_rdm_records/contrib/journal/custom_fields.py:38
 msgid "Please provide a valid ISSN."
@@ -4755,7 +4930,7 @@ msgstr "Том"
 
 #: invenio_rdm_records/contrib/journal/custom_fields.py:90
 msgid "e.g. 645"
-msgstr ""
+msgstr "напр. 645"
 
 #: invenio_rdm_records/contrib/journal/custom_fields.py:94
 #: invenio_rdm_records/templates/semantic-ui/journal.html:13
@@ -4764,7 +4939,7 @@ msgstr "Выпуск"
 
 #: invenio_rdm_records/contrib/journal/custom_fields.py:95
 msgid "e.g. 7"
-msgstr ""
+msgstr "напр. 7"
 
 #: invenio_rdm_records/contrib/journal/custom_fields.py:99
 msgid "Page range or article number"
@@ -4772,11 +4947,11 @@ msgstr "Старонкавы дыяпазон ці нумар артыкула"
 
 #: invenio_rdm_records/contrib/journal/custom_fields.py:100
 msgid "e.g. 15-23 or A29"
-msgstr ""
+msgstr "напр. 15-23 або А29"
 
 #: invenio_rdm_records/contrib/journal/custom_fields.py:105
 msgid "e.g. 2077-9550"
-msgstr ""
+msgstr "напр. 2077-9550"
 
 #: invenio_rdm_records/contrib/journal/custom_fields.py:106
 msgid "International Standard Serial Number"
@@ -4828,11 +5003,11 @@ msgstr "напрыклад, 1"
 
 #: invenio_rdm_records/contrib/meeting/custom_fields.py:136
 msgid "Part within the session."
-msgstr ""
+msgstr "Частка ў межах сесіі."
 
 #: invenio_rdm_records/contrib/meeting/sort.py:14
 msgid "Conference session [Newest]"
-msgstr ""
+msgstr "Сесія канферэнцыі [Найноўшыя]"
 
 #: invenio_rdm_records/contrib/thesis/custom_fields.py:72
 msgid "Awarding university"
@@ -4840,43 +5015,44 @@ msgstr "Які ўзнагародзіў універсітэт"
 
 #: invenio_rdm_records/contrib/thesis/custom_fields.py:77
 msgid "Awarding department"
-msgstr ""
+msgstr "Аддзел узнагароджання"
 
 #: invenio_rdm_records/contrib/thesis/custom_fields.py:82
 msgid "Thesis type"
-msgstr ""
+msgstr "Тып дыпломнай працы"
 
 #: invenio_rdm_records/contrib/thesis/custom_fields.py:83
 msgid "PhD"
-msgstr ""
+msgstr "кандыдат навук"
 
 #: invenio_rdm_records/contrib/thesis/custom_fields.py:85
 msgid "The type of thesis (e.g. Masters, PhD, Engineers, Bachelors)"
 msgstr ""
+"Тып дысертацыі (напрыклад, магістр, доктар філасофіі, інжынер, бакалаўр)"
 
 #: invenio_rdm_records/contrib/thesis/custom_fields.py:89
 msgid "Submission date"
-msgstr ""
+msgstr "Дата падачы"
 
 #: invenio_rdm_records/contrib/thesis/custom_fields.py:91
 msgid "Submission date in YYYY-MM-DD format."
-msgstr ""
+msgstr "Дата падачы ў фармаце ГГГГ-ММ-ДД."
 
 #: invenio_rdm_records/contrib/thesis/custom_fields.py:94
 msgid "Defense date"
-msgstr ""
+msgstr "Дата абароны"
 
 #: invenio_rdm_records/contrib/thesis/custom_fields.py:96
 msgid "Defense date in YYYY-MM-DD format."
-msgstr ""
+msgstr "Дата абароны ў фармаце ГГГГ-ММ-ДД."
 
 #: invenio_rdm_records/jobs/jobs.py:21
 msgid "Updates expired embargoes"
-msgstr ""
+msgstr "Эмбарга на абнаўленні са скончаным тэрмінам дзеяння"
 
 #: invenio_rdm_records/jobs/jobs.py:22
 msgid "Update expired embargoes"
-msgstr ""
+msgstr "Абнавіць эмбарга, тэрмін дзеяння якога скончыўся"
 
 #: invenio_rdm_records/oaiserver/services/config.py:50
 msgid "Spec"
@@ -4934,12 +5110,12 @@ msgstr "Прапанова супольнасці"
 #: invenio_rdm_records/requests/access/requests.py:190
 #, python-format
 msgid "Click <a href=\"%(url)s\">here</a> to access the record."
-msgstr ""
+msgstr "Націсніце <a href=\"%(url)s\">тут</a>, каб атрымаць доступ да запісу."
 
 #: invenio_rdm_records/requests/access/requests.py:319
 #: invenio_rdm_records/requests/access/requests.py:324
 msgid "Not a valid number of days."
-msgstr ""
+msgstr "Несапраўдная колькасць дзён."
 
 #: invenio_rdm_records/resources/config.py:157
 msgid "Citation string style not found."
@@ -4963,7 +5139,7 @@ msgstr "Запіс выдалены"
 
 #: invenio_rdm_records/resources/config.py:219
 msgid "Cannot publish without selecting a community."
-msgstr ""
+msgstr "Немагчыма апублікаваць без выбару суполкі."
 
 #: invenio_rdm_records/resources/config.py:402
 msgid "No secret link found with the given ID."
@@ -4971,15 +5147,15 @@ msgstr "Не знойдзена сакрэтных спасылак з дадз�
 
 #: invenio_rdm_records/resources/config.py:410
 msgid "No grant found with the given ID."
-msgstr ""
+msgstr "Грант не знойдзены з дадзеным ідэнтыфікатарам."
 
 #: invenio_rdm_records/resources/config.py:423
 msgid "No grant found by given user id."
-msgstr ""
+msgstr "Для дадзенага ідэнтыфікатара карыстальніка грант не знойдзены."
 
 #: invenio_rdm_records/resources/config.py:430
 msgid "No grant found by given group id."
-msgstr ""
+msgstr "Не знойдзены грант для дадзенага ідэнтыфікатара групы."
 
 #: invenio_rdm_records/resources/iiif.py:99
 msgid "Image size limit exceeded"
@@ -4994,11 +5170,11 @@ msgstr ""
 
 #: invenio_rdm_records/resources/deserializers/rocrate/__init__.py:31
 msgid "Invalid RO-Crate metadata format, missing '@graph' key."
-msgstr ""
+msgstr "Няправільны фармат метададзеных RO-Crate, адсутнічае ключ \"@graph\"."
 
 #: invenio_rdm_records/resources/deserializers/rocrate/schema.py:102
 msgid "'@type' must be 'Person' or 'Organization'"
-msgstr ""
+msgstr "'@type' павінен быць 'Person' або 'Organization'"
 
 #: invenio_rdm_records/resources/deserializers/rocrate/schema.py:138
 msgid "Format must be a list of strings."
@@ -5007,11 +5183,11 @@ msgstr "Фармат павінен быць спісам радковых зн�
 #: invenio_rdm_records/resources/serializers/utils.py:38
 #, python-format
 msgid "The '%(vocabulary)s' vocabulary item '%(id_)s' was not found."
-msgstr ""
+msgstr "Элемент слоўніка «%(vocabulary)s» «%(id_)s» не знойдзены."
 
 #: invenio_rdm_records/resources/serializers/cff/schema.py:29
 msgid "One of 'family-names' or 'given-names' is required."
-msgstr ""
+msgstr "Патрабуецца адно з «прозвішчаў» або «імёнаў»."
 
 #: invenio_rdm_records/resources/serializers/datacite/schema.py:281
 msgid "Invalid publication date value."
@@ -5033,12 +5209,16 @@ msgstr "Дата публікацыі"
 msgid ""
 "Affiliation failed to serialize: one of 'id' or 'name' must be provided."
 msgstr ""
+"Не ўдалося серыялізаваць прыналежнасць: трэба ўказаць адно з \"id\" або "
+"\"name\"."
 
 #: invenio_rdm_records/resources/serializers/schemaorg/schema.py:369
 msgid ""
 "Funding serialization failed on award: one of 'id' or ('number' and 'title')"
 " are required."
 msgstr ""
+"Серыялізацыя фінансавання не атрымалася пры ўзнагароджанні: патрабуецца адно"
+" з \"id\" або (\"number\" і \"title\")."
 
 #: invenio_rdm_records/resources/serializers/ui/fields.py:37
 #: invenio_rdm_records/services/facets.py:33
@@ -5093,15 +5273,15 @@ msgstr ""
 
 #: invenio_rdm_records/resources/serializers/ui/schema.py:303
 msgid "Submitted: "
-msgstr ""
+msgstr "Адпраўлена:"
 
 #: invenio_rdm_records/resources/serializers/ui/schema.py:304
 msgid "Defended: "
-msgstr ""
+msgstr "Абараніў:"
 
 #: invenio_rdm_records/services/errors.py:22
 msgid "Grant for this user/role already exists within this record."
-msgstr ""
+msgstr "Грант для гэтага карыстальніка/ролі ўжо існуе ў гэтым запісе."
 
 #: invenio_rdm_records/services/errors.py:54
 #, python-format
@@ -5145,11 +5325,11 @@ msgstr "Запыт на доступ дублюе ўжо існуючы"
 
 #: invenio_rdm_records/services/errors.py:216
 msgid "Cannot publish without a community."
-msgstr ""
+msgstr "Немагчыма апублікаваць без супольнасці."
 
 #: invenio_rdm_records/services/errors.py:222
 msgid "A record should be part of at least 1 community."
-msgstr ""
+msgstr "Запіс павінен быць часткай як мінімум 1 суполкі."
 
 #: invenio_rdm_records/services/facets.py:43
 msgid "Unpublished"
@@ -5174,6 +5354,8 @@ msgid ""
 "Record visibility can not be changed to restricted anymore. Please contact "
 "support if you still need to make these changes."
 msgstr ""
+"Бачнасць запісу больш нельга змяніць на абмежаваную. Звярніцеся ў службу "
+"падтрымкі, калі вам усё яшчэ трэба ўнесці гэтыя змены."
 
 #: invenio_rdm_records/services/access/service.py:140
 #: invenio_rdm_records/services/access/service.py:174
@@ -5186,7 +5368,7 @@ msgstr "Нельга перанесці тэрмін спынення дзеян
 
 #: invenio_rdm_records/services/access/service.py:195
 msgid "An access permission level is required"
-msgstr ""
+msgstr "Патрабуецца ўзровень дазволу доступу"
 
 #: invenio_rdm_records/services/access/service.py:210
 msgid "Invalid access permission level."
@@ -5214,12 +5396,12 @@ msgstr "Супольнасць не знойдзена."
 
 #: invenio_rdm_records/services/communities/service.py:425
 msgid "Community already included."
-msgstr ""
+msgstr "Супольнасць ужо ўключана."
 
 #: invenio_rdm_records/services/community_inclusion/service.py:45
 #: invenio_rdm_records/services/community_inclusion/service.py:59
 msgid "Invalid request type."
-msgstr ""
+msgstr "Няправільны тып запыту."
 
 #: invenio_rdm_records/services/community_inclusion/service.py:78
 msgid ""
@@ -5247,6 +5429,8 @@ msgid ""
 "A previous version used a DOI registered from {sitename}. This version must "
 "also use a DOI from {sitename}."
 msgstr ""
+"У папярэдняй версіі выкарыстоўваўся DOI, зарэгістраваны з {sitename}. Гэтая "
+"версія таксама павінна выкарыстоўваць DOI ад {sitename}."
 
 #: invenio_rdm_records/services/components/pids.py:37
 #: invenio_rdm_records/services/components/pids.py:46
@@ -5256,6 +5440,9 @@ msgid ""
 "without one. You cannot use a DOI registered from {sitename} for this "
 "version."
 msgstr ""
+"Папярэдняя версія была апублікавана з DOI ад знешняга пастаўшчыка або без "
+"яго. Вы не можаце выкарыстоўваць DOI, зарэгістраваны з {sitename} для гэтай "
+"версіі."
 
 #: invenio_rdm_records/services/components/review.py:37
 msgid ""
@@ -5271,45 +5458,46 @@ msgstr "Апісання не дадзена."
 
 #: invenio_rdm_records/services/github/metadata.py:178
 msgid "Citation schema is needed to load citation metadata."
-msgstr ""
+msgstr "Схема цытавання патрэбна для загрузкі метададзеных цытавання."
 
 #: invenio_rdm_records/services/pids/errors.py:22
 #, python-brace-format
 msgid "No configuration defined for PIDs {schemes}"
-msgstr ""
+msgstr "Не вызначана канфігурацыя для PID {schemes}"
 
 #: invenio_rdm_records/services/pids/errors.py:33
 #, python-format
 msgid "Unknown PID provider %(provider)s for %(scheme)s"
-msgstr ""
+msgstr "Невядомы пастаўшчык PID %(provider)s для %(scheme)s"
 
 #: invenio_rdm_records/services/pids/manager.py:86
 #, python-brace-format
 msgid "Invalid {scheme}"
-msgstr ""
+msgstr "Няправільны {scheme}"
 
 #: invenio_rdm_records/services/pids/manager.py:162
 #, python-brace-format
 msgid "A PID already exists for type {scheme}"
-msgstr ""
+msgstr "PID ужо існуе для тыпу {scheme}"
 
 #: invenio_rdm_records/services/pids/manager.py:169
 msgid "External identifier value is required."
-msgstr ""
+msgstr "Патрабуецца значэнне знешняга ідэнтыфікатара."
 
 #: invenio_rdm_records/services/pids/manager.py:204
 #: invenio_rdm_records/services/pids/manager.py:230
 #, python-brace-format
 msgid "PID not found for type {scheme}"
-msgstr ""
+msgstr "PID не знойдзены для тыпу {scheme}"
 
 #: invenio_rdm_records/services/pids/manager.py:251
 msgid "Cannot discard a reserved or registered persistent identifier."
 msgstr ""
+"Немагчыма адхіліць зарэзерваваны або зарэгістраваны пастаянны ідэнтыфікатар."
 
 #: invenio_rdm_records/services/pids/providers/base.py:85
 msgid "You must provide a pid value."
-msgstr ""
+msgstr "Вы павінны ўказаць значэнне pid."
 
 #: invenio_rdm_records/services/pids/providers/base.py:176
 #, python-brace-format
@@ -5327,11 +5515,13 @@ msgid ""
 "The prefix '{prefix}' is managed by {sitename}. Please supply an external "
 "DOI or select 'No' to have a DOI generated for you."
 msgstr ""
+"Прэфікс '{prefix}' кіруецца {sitename}. Укажыце знешні DOI або выберыце "
+"«Не», каб DOI быў створаны для вас."
 
 #: invenio_rdm_records/services/pids/providers/external.py:91
 #, python-brace-format
 msgid "Missing {scheme} for required field."
-msgstr ""
+msgstr "Адсутнічае {scheme} для абавязковага поля."
 
 #: invenio_rdm_records/services/review/service.py:58
 msgid "Invalid review type."
@@ -5369,12 +5559,12 @@ msgstr "Дата заканчэння эмбарга павінна быць у 
 #: invenio_rdm_records/services/schemas/access.py:65
 #, python-brace-format
 msgid "'{field_name}' must be either 'public' or 'restricted'"
-msgstr ""
+msgstr "'{field_name}' павінен быць або 'публічным', або 'абмежаваным'"
 
 #: invenio_rdm_records/services/schemas/community_records.py:34
 #, python-brace-format
 msgid "Too many records passed, {max_number} max allowed."
-msgstr ""
+msgstr "Занадта шмат запісаў, дазволена максімум {max_number}."
 
 #: invenio_rdm_records/services/schemas/community_records.py:51
 #, python-brace-format
@@ -5415,54 +5605,59 @@ msgstr "Невалідны URL."
 #: invenio_rdm_records/services/schemas/metadata.py:247
 msgid "An existing id or a free text title must be present"
 msgstr ""
+"Павінен прысутнічаць існуючы ідэнтыфікатар або свабодны тэкст загалоўка"
 
 #: invenio_rdm_records/services/schemas/metadata.py:252
 msgid ""
 "Only an existing id or free text title/description/link is accepted, but not"
 " both cases at the same time"
 msgstr ""
+"Прымаецца толькі існуючы ідэнтыфікатар або свабодны тэкст "
+"загалоўка/апісання/спасылкі, але не абодва выпадкі адначасова"
 
 #: invenio_rdm_records/services/schemas/metadata.py:342
 msgid ""
 "At least one of ['geometry', 'place',                 identifiers', "
 "'description'] must be present."
 msgstr ""
+"Прынамсі адзін з ['geometry', 'place', identifiers', 'description'] павінен "
+"прысутнічаць."
 
 #: invenio_rdm_records/services/schemas/metadata.py:381
 msgid "Size cannot be a blank string."
-msgstr ""
+msgstr "Памер не можа быць пустым радком."
 
 #: invenio_rdm_records/services/schemas/metadata.py:384
 msgid "Format cannot be a blank string."
-msgstr ""
+msgstr "Фармат не можа быць пустым радком."
 
 #: invenio_rdm_records/services/schemas/record.py:44
 msgid "Invalid persistent identifier scheme."
-msgstr ""
+msgstr "Няправільная схема пастаяннага ідэнтыфікатара."
 
 #: invenio_rdm_records/services/schemas/record_communities.py:37
 #, python-brace-format
 msgid "Too many communities passed, {max_number} max allowed."
-msgstr ""
+msgstr "Занадта шмат суполак пройдзена, максімум дазволена {max_number}."
 
 #: invenio_rdm_records/services/schemas/record_communities.py:54
 #, python-brace-format
 msgid "Duplicated communities {com_ids}."
-msgstr ""
+msgstr "Дубляваныя суполкі {com_ids}."
 
 #: invenio_rdm_records/services/schemas/parent/__init__.py:28
 #, python-brace-format
 msgid "Invalid persistent identifier scheme {scheme}."
-msgstr ""
+msgstr "Няправільная схема пастаяннага ідэнтыфікатара {scheme}."
 
 #: invenio_rdm_records/templates/semantic-ui/meeting.html:32
 msgid "Session part"
-msgstr ""
+msgstr "Сесійная частка"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.accept.jinja:21
 #, python-brace-format
 msgid "✅ Community inclusion accepted for '{record_title}'"
-msgstr ""
+msgstr "✅ Уключэнне ў супольнасць прымаецца для «{record_title}»"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.accept.jinja:27
 #, python-brace-format
@@ -5470,6 +5665,8 @@ msgid ""
 "The community curator '@{curator_name}' accepted the record '{record_title}'"
 " into the community '{community_title}'"
 msgstr ""
+"Куратар суполкі '@{curator_name}' прыняў запіс '{record_title}' у суполку "
+"'{community_title}'"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.accept.jinja:39
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.accept.jinja:58
@@ -5481,7 +5678,7 @@ msgstr ""
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.expire.jinja:27
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.expire.jinja:50
 msgid "Check out the submission request"
-msgstr ""
+msgstr "Праверце запыт на адпраўку"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.accept.jinja:51
 #, python-brace-format
@@ -5489,6 +5686,8 @@ msgid ""
 "The community curator @{curator_name} accepted the record '{record_title}' "
 "into the community '{community_title}'"
 msgstr ""
+"Куратар суполкі @{curator_name} прыняў запіс '{record_title}' у суполку "
+"'{community_title}'"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.accept.jinja:60
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.accept.jinja:74
@@ -5517,6 +5716,8 @@ msgid ""
 "This is an auto-generated message. To manage notifications, visit your "
 "account settings"
 msgstr ""
+"Гэта аўтаматычна створанае паведамленне. Каб кіраваць апавяшчэннямі, "
+"перайдзіце ў налады ўліковага запісу"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.accept.jinja:65
 #, python-brace-format
@@ -5524,11 +5725,13 @@ msgid ""
 "The community curator *@{curator_name}* accepted the record *{record_title}*"
 " into the community *{community_title}*"
 msgstr ""
+"Куратар суполкі *@{curator_name}* прыняў запіс *{record_title}* у суполку "
+"*{community_title}*"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.cancel.jinja:20
 #, python-brace-format
 msgid "❌ Community inclusion cancelled for '{record_title}'"
-msgstr ""
+msgstr "❌ Уключэнне ў супольнасць адменена для «{record_title}»"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.cancel.jinja:26
 #, python-brace-format
@@ -5536,6 +5739,8 @@ msgid ""
 "The record submission for your community '{community_title}' was cancelled "
 "by '@{cancel_name}'."
 msgstr ""
+"Адпраўка запісу для вашай суполкі '{community_title}' была адменена "
+"'@{cancel_name}'."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.cancel.jinja:41
 #, python-brace-format
@@ -5543,13 +5748,15 @@ msgid ""
 "The record submission for your community '{community_title}' was cancelled "
 "by @'{cancel_name}'."
 msgstr ""
+"Адпраўка запісу для вашай суполкі '{community_title}' была адменена "
+"@'{cancel_name}'."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.cancel.jinja:43
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.decline.jinja:57
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.expire.jinja:41
 #, python-brace-format
 msgid "Check out the submission request: {request_link}"
-msgstr ""
+msgstr "Праверце запыт на адпраўку: {request_link}"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.cancel.jinja:48
 #, python-brace-format
@@ -5557,11 +5764,13 @@ msgid ""
 "The record submission for your community *'{community_title}'* was cancelled"
 " by *'{cancel_name}'*."
 msgstr ""
+"Адпраўка запісу для вашай суполкі *'{community_title}'* была адменена "
+"*'{cancel_name}'*."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.decline.jinja:20
 #, python-brace-format
 msgid "⛔️ Community inclusion declined for '{record_title}'"
-msgstr ""
+msgstr "⛔️ Уключэнне ў супольнасць адхілена для «{record_title}»"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.decline.jinja:26
 #, python-brace-format
@@ -5569,6 +5778,8 @@ msgid ""
 "The community curator '@{curator_name}' declined the record '{record_title}'"
 " into the community '{community_title}'"
 msgstr ""
+"Куратар суполкі '@{curator_name}' адхіліў запіс '{record_title}' у суполку "
+"'{community_title}'"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.decline.jinja:50
 #, python-brace-format
@@ -5576,6 +5787,8 @@ msgid ""
 "The community curator @{curator_name} declined the record '{record_title}' "
 "into the community '{community_title}'"
 msgstr ""
+"Куратар суполкі @{curator_name} адхіліў запіс '{record_title}' у суполку "
+"'{community_title}'"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.decline.jinja:64
 #, python-brace-format
@@ -5583,22 +5796,24 @@ msgid ""
 "The community curator *@{curator_name}* declined the record *{record_title}*"
 " into the community *{community_title}*"
 msgstr ""
+"Куратар суполкі *@{curator_name}* адхіліў запіс *{record_title}* у суполку "
+"*{community_title}*"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.expire.jinja:18
 #, python-brace-format
 msgid "⌛️ Community inclusion expired for '{record_title}'"
-msgstr ""
+msgstr "⌛️ Тэрмін уключэння ў супольнасць скончыўся для «{record_title}»"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.expire.jinja:24
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.expire.jinja:39
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.expire.jinja:48
 msgid "The submission for your record has expired."
-msgstr ""
+msgstr "Тэрмін адпраўкі для запісу скончыўся."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.submit.jinja:19
 #, python-brace-format
 msgid "📥 New record submission to your community '{community_title}'"
-msgstr ""
+msgstr "📥 Адпраўка новага запісу ў вашу суполку '{community_title}'"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.submit.jinja:25
 #, python-brace-format
@@ -5606,12 +5821,14 @@ msgid ""
 "The record '{record_title}' was submitted to your community "
 "'{community_title}' by '@{creator_name}'"
 msgstr ""
+"Запіс '{record_title}' быў адпраўлены ў вашу суполку '{community_title}' "
+"карыстальнікам '@{creator_name}'"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.submit.jinja:37
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.submit.jinja:56
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.submit.jinja:70
 msgid "Review the submission request"
-msgstr ""
+msgstr "Праглядзіце запыт на адпраўку"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.submit.jinja:49
 #, python-brace-format
@@ -5619,6 +5836,8 @@ msgid ""
 "The record '{record_title}' was submitted to your community "
 "'{community_title}' by @'{creator_name}'."
 msgstr ""
+"Запіс '{record_title}' быў адпраўлены ў вашу суполку '{community_title}' "
+"@'{creator_name}'."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/community-submission.submit.jinja:63
 #, python-brace-format
@@ -5626,6 +5845,8 @@ msgid ""
 "The record *'{record_title}'* was submitted to your community "
 "*'{community_title}'* by *@'{creator_name}'*."
 msgstr ""
+"Запіс *'{record_title}'* быў адпраўлены ў вашу суполку *'{community_title}'*"
+" карыстальнікам *@'{creator_name}'*."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:17
 #, python-brace-format
@@ -5633,16 +5854,17 @@ msgid ""
 "👤✔️ You were granted {permission} access to all versions of the record "
 "'{record_title}'"
 msgstr ""
+"👤✔️ Вы атрымалі {permission} доступ да ўсіх версій запісу '{record_title}'"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:20
 #, python-brace-format
 msgid "👤✔️ You were granted {permission} access to draft '{record_title}'"
-msgstr ""
+msgstr "👤✔️ Вы атрымалі {permission} доступ да чарнавіка \"{record_title}\""
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:22
 #, python-brace-format
 msgid "👤✔️ You were granted {permission} access to a draft"
-msgstr ""
+msgstr "👤✔️ Вы атрымалі {permission} доступ да чарнавіка"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:32
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:75
@@ -5651,17 +5873,18 @@ msgid ""
 "You have now permission to {permission} all versions of the record "
 "'{record_title}'."
 msgstr ""
+"Цяпер у вас ёсць дазвол на {permission} усе версіі запісу '{record_title}'."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:35
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:78
 #, python-brace-format
 msgid "You have now permission to {permission} the draft '{record_title}'."
-msgstr ""
+msgstr "Цяпер у вас ёсць дазвол на {permission} чарнавік «{record_title}»."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:37
 #, python-brace-format
 msgid "You have now permission to {permission} a draft."
-msgstr ""
+msgstr "Цяпер у вас ёсць дазвол на {permission} чарнавік."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:44
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:86
@@ -5683,45 +5906,49 @@ msgstr "Суадносіны:"
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.decline.jinja:52
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.decline.jinja:66
 msgid "View the record"
-msgstr ""
+msgstr "Праглядзіце запіс"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:56
 msgid "View the draft"
-msgstr ""
+msgstr "Прагляд чарнавіка"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:80
 #, python-brace-format
 msgid "You have now permission to {permission} the draft."
-msgstr ""
+msgstr "Цяпер у вас ёсць дазвол на {permission} чарнавік."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:91
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.cancel.jinja:52
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.decline.jinja:53
 msgid "View the record: "
-msgstr ""
+msgstr "Паглядзець запіс:"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:91
 msgid "View the draft: "
-msgstr ""
+msgstr "Паглядзець чарнавік:"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/grant-user-access.create.jinja:93
 msgid ""
 "This is an auto-generated message. To manage notifications, visit your "
 "account settings: "
 msgstr ""
+"Гэта аўтаматычна створанае паведамленне. Каб кіраваць апавяшчэннямі, "
+"перайдзіце ў налады ўліковага запісу:"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request-token.create.jinja:9
 #, python-brace-format
 msgid "❗️Access request for '{record_title}' requires action"
-msgstr ""
+msgstr "❗️Запыт доступу для '{record_title}' патрабуе дзеяння"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request-token.create.jinja:15
 msgid "Please verify the email address in order to submit the access request"
 msgstr ""
+"Калі ласка, спраўдзіце адрас электроннай пошты, каб адправіць запыт на "
+"доступ"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request-token.create.jinja:18
 msgid "Verify e-mail address"
-msgstr ""
+msgstr "Праверце адрас электроннай пошты"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request-token.create.jinja:30
 #, python-format
@@ -5729,12 +5956,14 @@ msgid ""
 "Please verify your e-mail address via the following link in order to submit "
 "the access request for the record '%(record_title)s'."
 msgstr ""
+"Калі ласка, пацвердзіце свой адрас электроннай пошты па наступнай спасылцы, "
+"каб адправіць запыт на доступ да запісу '%(record_title)s'."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request-token.create.jinja:32
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request-token.create.jinja:39
 #, python-format
 msgid "Verify e-mail address: %(url)s"
-msgstr ""
+msgstr "Праверце адрас электроннай пошты: %(url)s"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request-token.create.jinja:37
 #, python-format
@@ -5742,84 +5971,86 @@ msgid ""
 "Please verify your e-mail address via the following link in order to submit "
 "the access request for the record *%(record_title)s*."
 msgstr ""
+"Калі ласка, пацвердзіце свой адрас электроннай пошты па наступнай спасылцы, "
+"каб адправіць запыт на доступ да запісу *%(record_title)s*."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.accept.jinja:9
 #, python-brace-format
 msgid "✅ Access request for '{record_title}' was accepted."
-msgstr ""
+msgstr "✅ Запыт на доступ да '{record_title}' быў прыняты."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.accept.jinja:14
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.accept.jinja:21
 #, python-brace-format
 msgid "Your access request for '{record_title}' was accepted."
-msgstr ""
+msgstr "Ваш запыт на доступ да '{record_title}' быў прыняты."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.accept.jinja:17
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.accept.jinja:30
 msgid "Access the record"
-msgstr ""
+msgstr "Доступ да запісу"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.accept.jinja:23
 #, python-brace-format
 msgid "Access the record here: {url}"
-msgstr ""
+msgstr "Доступ да запісу тут: {url}"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.accept.jinja:28
 #, python-brace-format
 msgid "Your access request for *'{record_title}'* was accepted."
-msgstr ""
+msgstr "Ваш запыт на доступ да *'{record_title}'* быў прыняты."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.cancel.jinja:15
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.cancel.jinja:20
 msgid "❌ Access request canceled"
-msgstr ""
+msgstr "❌ Запыт доступу адменены"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.cancel.jinja:21
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.cancel.jinja:45
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.cancel.jinja:59
 msgid "Your access request has been canceled"
-msgstr ""
+msgstr "Ваш запыт на доступ быў адменены"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.decline.jinja:16
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.decline.jinja:15
 msgid "⛔️ Access request declined"
-msgstr ""
+msgstr "⛔️ Запыт на доступ адхілены"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.decline.jinja:22
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.decline.jinja:21
 #, python-brace-format
 msgid "The owner of '{record_title}' has declined your access request"
-msgstr ""
+msgstr "Уладальнік '{record_title}' адхіліў ваш запыт доступу"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.decline.jinja:46
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.decline.jinja:45
 #, python-brace-format
 msgid "The owner of '{record_title}' has rejected your access request"
-msgstr ""
+msgstr "Уладальнік '{record_title}' адхіліў ваш запыт доступу"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.decline.jinja:60
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.decline.jinja:59
 #, python-brace-format
 msgid "The owner of *{record_title}* has rejected your access request"
-msgstr ""
+msgstr "Уладальнік *{record_title}* адхіліў ваш запыт на доступ"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.submit.jinja:16
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.submit.jinja:15
 #, python-brace-format
 msgid "📥 New access request for your record '{record_title}'"
-msgstr ""
+msgstr "📥 Новы запыт доступу да вашага запісу \"{record_title}\""
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.submit.jinja:22
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.submit.jinja:21
 #, python-brace-format
 msgid "An access request was submitted for your record '{record_title}'."
-msgstr ""
+msgstr "Быў адпраўлены запыт на доступ да вашага запісу \"{record_title}\"."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.submit.jinja:25
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.submit.jinja:24
 #, python-brace-format
 msgid "The requestor's e-mail address: {email}"
-msgstr ""
+msgstr "Адрас электроннай пошты заяўніка: {email}"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.submit.jinja:28
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.submit.jinja:42
@@ -5828,18 +6059,18 @@ msgstr ""
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.submit.jinja:41
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.submit.jinja:50
 msgid "See request details"
-msgstr ""
+msgstr "Глядзіце дэталі запыту"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.submit.jinja:40
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.submit.jinja:49
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.submit.jinja:39
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.submit.jinja:48
 msgid "An access request was submitted for your record."
-msgstr ""
+msgstr "Запыт на доступ быў адпраўлены для вашага запісу."
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.submitted.jinja:11
 msgid "📥 Your access request was submitted successfully"
-msgstr ""
+msgstr "📥 Ваш запыт на доступ быў паспяхова адпраўлены"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.submitted.jinja:17
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.submitted.jinja:32
@@ -5848,49 +6079,55 @@ msgid ""
 "Your access request was submitted successfully. The request details are "
 "available at:"
 msgstr ""
+"Ваш запыт на доступ быў паспяхова адпраўлены. Падрабязнасці запыту даступныя"
+" па адрасе:"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.submitted.jinja:20
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.submitted.jinja:43
 msgid "View request details"
-msgstr ""
+msgstr "Прагляд падрабязнасцей запыту"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/guest-access-request.submitted.jinja:34
 msgid "View request details: "
-msgstr ""
+msgstr "Паглядзець дэталі запыту:"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.accept.jinja:10
 msgid "✅ Access request accepted"
-msgstr ""
+msgstr "✅ Запыт на доступ прыняты"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.accept.jinja:16
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.accept.jinja:40
 #, python-brace-format
 msgid "The owner of '{record_title}' has accepted your access request"
-msgstr ""
+msgstr "Уладальнік '{record_title}' прыняў ваш запыт на доступ"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.accept.jinja:54
 #, python-brace-format
 msgid "The owner of *{record_title}* has accepted your access request"
-msgstr ""
+msgstr "Уладальнік *{record_title}* прыняў ваш запыт на доступ"
 
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.cancel.jinja:26
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.cancel.jinja:50
 #: invenio_rdm_records/templates/semantic-ui/invenio_notifications/user-access-request.cancel.jinja:64
 #, python-brace-format
 msgid "Your access request has been canceled by {cancel_name}"
-msgstr ""
+msgstr "Ваш запыт на доступ быў адменены {cancel_name}"
 
 #: invenio_rdm_records/tokens/errors.py:24
 msgid ""
 "Missing \"kid\" key with personal access token ID in JWT header of resource "
 "access token."
 msgstr ""
+"У загалоўку JWT маркера доступу да рэсурсу адсутнічае ключ \"kid\" з "
+"асабістым ідэнтыфікатарам токена доступу."
 
 #: invenio_rdm_records/tokens/errors.py:33
 msgid ""
 "\"kid\" JWT header value of resource access token not a valid personal "
 "access token ID."
 msgstr ""
+"Значэнне загалоўка JWT \"kid\" маркера доступу да рэсурсу не з'яўляецца "
+"сапраўдным ідэнтыфікатарам асабістага маркера доступу."
 
 #: invenio_rdm_records/tokens/errors.py:41
 msgid "Failed to decode resource access token."
@@ -5898,11 +6135,11 @@ msgstr "Не атрымалася дэкадаваць токен для дос�
 
 #: invenio_rdm_records/tokens/errors.py:47
 msgid "The resource access token is invalid."
-msgstr ""
+msgstr "Токен доступу да рэсурсу несапраўдны."
 
 #: invenio_rdm_records/tokens/errors.py:53
 msgid "The resource access token subject is invalid."
-msgstr ""
+msgstr "Тэма маркера доступу да рэсурсу недапушчальная."
 
 #: invenio_rdm_records/tokens/errors.py:59
 msgid "The resource access token is expired."
@@ -5910,7 +6147,7 @@ msgstr "Тэрмін дзеяння токена для доступу да рэ
 
 #: invenio_rdm_records/tokens/errors.py:65
 msgid "Resource Access Tokens feature is currently disabled."
-msgstr ""
+msgstr "Функцыя маркераў доступу да рэсурсаў зараз адключана."
 
 #: invenio_rdm_records/tokens/scopes.py:16
 msgid "Allow generation of granular access JWT tokens."
@@ -5919,7 +6156,7 @@ msgstr "Дазволіць генерацыю грануляваных JWT-то�
 #: invenio_records_resources/records/systemfields/entity_reference.py:46
 #, python-format
 msgid "Invalid reference for '%(key)s': %(obj)s"
-msgstr ""
+msgstr "Няправільная спасылка для '%(key)s': %(obj)s"
 
 #: invenio_records_resources/resources/errors.py:73
 #: invenio_records_resources/resources/errors.py:74
@@ -5936,46 +6173,48 @@ msgstr "Унутраная серверная памылка"
 
 #: invenio_records_resources/resources/errors.py:135
 msgid "Invalid querystring parameters."
-msgstr ""
+msgstr "Няправільныя параметры радка запыту."
 
 #: invenio_records_resources/resources/errors.py:159
 msgid "The persistent identifier is already registered."
-msgstr ""
+msgstr "Пастаянны ідэнтыфікатар ужо зарэгістраваны."
 
 #: invenio_records_resources/resources/errors.py:165
 msgid "The persistent identifier does not exist."
-msgstr ""
+msgstr "Пастаянны ідэнтыфікатар не існуе."
 
 #: invenio_records_resources/resources/errors.py:171
 msgid "The persistent identifier is not registered."
-msgstr ""
+msgstr "Пастаянны ідэнтыфікатар не зарэгістраваны."
 
 #: invenio_records_resources/resources/errors.py:178
 msgid "Not found."
-msgstr ""
+msgstr "Не знойдзена."
 
 #: invenio_records_resources/resources/errors.py:185
 #, python-format
 msgid "Facet %(vocabulary_id)s not found."
-msgstr ""
+msgstr "Грань %(vocabulary_id)s не знойдзена."
 
 #: invenio_records_resources/resources/errors.py:198
 msgid "Unable to decode JSON data in request body."
-msgstr ""
+msgstr "Немагчыма дэкадаваць даныя JSON у целе запыту."
 
 #: invenio_records_resources/resources/errors.py:204
 #: invenio_records_resources/resources/errors.py:210
 msgid "Not a valid value."
-msgstr ""
+msgstr "Несапраўднае значэнне."
 
 #: invenio_records_resources/resources/errors.py:219
 msgid "The file upload transfer failed, please try again."
-msgstr ""
+msgstr "Не ўдалося загрузіць файл, паспрабуйце яшчэ раз."
 
 #: invenio_records_resources/resources/errors.py:226
 msgid ""
 "Uploading selected files will result in exceeding the max amount per record."
 msgstr ""
+"Запампоўка выбраных файлаў прывядзе да перавышэння максімальнай колькасці на"
+" запіс."
 
 #: invenio_records_resources/services/errors.py:51
 #, python-format
@@ -5983,21 +6222,23 @@ msgid ""
 "Revision id provided(%(expected_revision_id)s) doesn't match record's "
 "one(%(record_revision_id)s)"
 msgstr ""
+"Прадстаўлены ідэнтыфікатар версіі (%(expected_revision_id)s) не супадае з "
+"ідэнтыфікатарам запісу (%(record_revision_id)s)"
 
 #: invenio_records_resources/services/errors.py:87
 #, python-format
 msgid "Facet %(vocab)s not found."
-msgstr ""
+msgstr "Грань %(vocab)s не знойдзена."
 
 #: invenio_records_resources/services/errors.py:97
 #, python-format
 msgid "Record '%(recid)s' has no file '%(file_key)s'."
-msgstr ""
+msgstr "Запіс «%(recid)s» не мае файла «%(file_key)s»."
 
 #: invenio_records_resources/services/errors.py:113
 #, python-format
 msgid "Record '%(recid)s' failed to upload file '%(file_key)s'."
-msgstr ""
+msgstr "Запіс «%(recid)s» не здолеў загрузіць файл «%(file_key)s»."
 
 #: invenio_records_resources/services/errors.py:130
 #, python-brace-format
@@ -6005,26 +6246,32 @@ msgid ""
 "Uploading the selected files would result in {files_count} files (max is "
 "{max_files})."
 msgstr ""
+"Запампоўка выбраных файлаў прывядзе да {files_count} файлаў (максімум "
+"{max_files})."
 
 #: invenio_records_resources/services/custom_fields/errors.py:37
 #, python-format
 msgid ""
 "Namespace %(given_namespace)s is not valid for custom field %(field_name)s."
 msgstr ""
+"Прастора імёнаў %(given_namespace)s несапраўдная для карыстальніцкага поля "
+"%(field_name)s."
 
 #: invenio_records_resources/services/custom_fields/errors.py:54
 #, python-format
 msgid "Custom fields %(field_names)s are not configured."
-msgstr ""
+msgstr "Карыстальніцкія палі %(field_names)s не настроены."
 
 #: invenio_records_resources/services/custom_fields/errors.py:70
 #, python-format
 msgid "Invalid argument %(arg_name)s passed when initializing custom field."
 msgstr ""
+"Няправільны аргумент %(arg_name)s перададзены пры ініцыялізацыі "
+"карыстальніцкага поля."
 
 #: invenio_records_resources/services/files/service.py:318
 msgid "File upload transfer failed."
-msgstr ""
+msgstr "Памылка перадачы запампоўкі файла."
 
 #: invenio_records_resources/services/files/components/metadata.py:83
 msgid "Empty files are not accepted."
@@ -6038,111 +6285,113 @@ msgstr ""
 
 #: invenio_records_resources/services/records/params/pagination.py:39
 msgid "Invalid pagination parameters."
-msgstr ""
+msgstr "Няправільныя параметры пагінацыі."
 
 #: invenio_records_resources/services/records/params/querystr.py:30
 msgid "You cannot specify both 'q' and 'suggest' parameters at the same time."
-msgstr ""
+msgstr "Вы не можаце адначасова ўказаць параметры «q» і «suggest»."
 
 #: invenio_records_resources/services/records/params/querystr.py:41
 msgid "Invalid 'suggest' parameter."
-msgstr ""
+msgstr "Няправільны параметр \"прапанаваць\"."
 
 #: invenio_records_resources/services/records/params/sort.py:62
 #, python-format
 msgid "Invalid sort option '%(sort_option)s'."
-msgstr ""
+msgstr "Няправільны параметр сартавання '%(sort_option)s'."
 
 #: invenio_records_resources/services/records/queryparser/transformer.py:128
 #: invenio_records_resources/services/records/queryparser/transformer.py:133
 #, python-format
 msgid "Invalid search field: %(field_name)s."
-msgstr ""
+msgstr "Няправільнае поле пошуку: %(field_name)s."
 
 #: invenio_records_rest/config.py:268
 msgid "Most recent"
-msgstr ""
+msgstr "Самы апошні"
 
 #: invenio_records_rest/errors.py:51
 msgid "Invalid query syntax."
-msgstr ""
+msgstr "Няправільны сінтаксіс запыту."
 
 #: invenio_records_rest/errors.py:67
 #, python-format
 msgid "Style %(style)s could not be found."
-msgstr ""
+msgstr "Стыль %(style)s не знойдзены."
 
 #: invenio_records_rest/errors.py:93
 msgid "PID does not exist."
-msgstr ""
+msgstr "PID не існуе."
 
 #: invenio_records_rest/errors.py:105
 msgid "PID is not registered."
-msgstr ""
+msgstr "PID не зарэгістраваны."
 
 #: invenio_records_rest/errors.py:117
 msgid "PID has been deleted."
-msgstr ""
+msgstr "PID быў выдалены."
 
 #: invenio_records_rest/errors.py:129
 #, python-format
 msgid "No object assigned to %(pid)s."
-msgstr ""
+msgstr "Няма аб'ектаў, прызначаных для %(pid)s."
 
 #: invenio_records_rest/errors.py:142
 #, python-format
 msgid "Invalid redirect - pid_type %(pid_type)s endpoint missing."
 msgstr ""
+"Няправільнае перанакіраванне - адсутнічае канчатковая кропка pid_type "
+"%(pid_type)s."
 
 #: invenio_records_rest/errors.py:160
 #, python-format
 msgid "PID %(pid)s could not be resolved."
-msgstr ""
+msgstr "PID %(pid)s не можа быць вырашаны."
 
 #: invenio_records_rest/errors.py:174
 #, python-format
 msgid "Unsupported media type \"%(content_type)s\"."
-msgstr ""
+msgstr "Непадтрымоўваны тып носьбіта \"%(content_type)s\"."
 
 #: invenio_records_rest/errors.py:188
 msgid "Could not load data."
-msgstr ""
+msgstr "Не атрымалася загрузіць даныя."
 
 #: invenio_records_rest/errors.py:200
 msgid "Could not patch JSON."
-msgstr ""
+msgstr "Немагчыма выправіць JSON."
 
 #: invenio_records_rest/errors.py:213
 #, python-format
 msgid "Missing %(ctx_field)s context."
-msgstr ""
+msgstr "Адсутнічае кантэкст %(ctx_field)s."
 
 #: invenio_records_rest/errors.py:228
 #, python-format
 msgid "No completions requested.%(options)s"
-msgstr ""
+msgstr "Дапаўненні не запытваюцца.%(options)s"
 
 #: invenio_records_rest/errors.py:243
 #, python-format
 msgid "Validation error: %(error)s."
-msgstr ""
+msgstr "Памылка праверкі: %(error)s."
 
 #: invenio_records_rest/errors.py:257
 msgid "An internal server error occurred when handling the request."
-msgstr ""
+msgstr "Пры апрацоўцы запыту адбылася ўнутраная памылка сервера."
 
 #: invenio_records_rest/views.py:66
 msgid "The syntax of the search query is invalid."
-msgstr ""
+msgstr "Сінтаксіс пошукавага запыту няправільны."
 
 #: invenio_records_rest/views.py:441
 msgid "The query parameters from and page must not be used at the same time."
-msgstr ""
+msgstr "Параметры запыту from і page не павінны выкарыстоўвацца адначасова."
 
 #: invenio_records_rest/views.py:515
 #, python-format
 msgid "Maximum number of %(count)s results have been reached."
-msgstr ""
+msgstr "Дасягнута максімальная колькасць вынікаў %(count)s."
 
 #: invenio_records/admin.py:43
 msgid "Revision"
@@ -6151,16 +6400,16 @@ msgstr "Выпраўленне"
 #: invenio_records/admin.py:70
 #, python-format
 msgid "Failed to delete record. %(error)s"
-msgstr ""
+msgstr "Не ўдалося выдаліць запіс. %(error)s"
 
 #: invenio_records_ui/templates/invenio_records_ui/tombstone.html:13
 #: invenio_records_ui/templates/semantic-ui/invenio_records_ui/tombstone.html:13
 msgid "TOMBSTONE"
-msgstr ""
+msgstr "НАГРАБАЛЬНАЯ ПАМЯТА"
 
 #: invenio_requests/resources/requests/fields.py:24
 msgid "Not a valid reference."
-msgstr ""
+msgstr "Несапраўдная спасылка."
 
 #: invenio_requests/services/events/service.py:167
 msgid "deleted a comment"
@@ -6188,15 +6437,15 @@ msgstr "Падсупольнасць"
 
 #: invenio_requests/services/requests/facets.py:33
 msgid "Community manage record"
-msgstr ""
+msgstr "Кіраванне запісам супольнасці"
 
 #: invenio_requests/services/requests/facets.py:34
 msgid "Upgrade legacy record"
-msgstr ""
+msgstr "Абнавіць стары запіс"
 
 #: invenio_requests/services/user_moderation/errors.py:14
 msgid "Invalid creator for user moderation request."
-msgstr ""
+msgstr "Няправільны стваральнік для запыту на мадэрацыю карыстальніка."
 
 #: invenio_requests/services/user_moderation/errors.py:20
 msgid "There is already an open moderation request for this user."
@@ -6216,6 +6465,7 @@ msgid ""
 "    metadata of the record is kept for archival purposes.\n"
 "  "
 msgstr ""
+"\n"
 "Запіс, які вы спрабуеце адкрыць, быў выдалены з %(sitename)s.\n"
 "      Метададзеныя гэтага запісу захаваны ў архіўных мэтах."
 
@@ -6315,7 +6565,7 @@ msgstr ""
 
 #: invenio_theme/templates/semantic-ui/invenio_theme/page.html:89
 msgid "Skip to main"
-msgstr ""
+msgstr "Перайсці да асноўнага"
 
 #: invenio_theme/templates/semantic-ui/invenio_theme/page_settings.html:26
 msgid "Account settings"
@@ -6538,6 +6788,7 @@ msgid ""
 "                    your <a href=\"%(profile_url)s\">profile settings</a>\n"
 "                    "
 msgstr ""
+"\n"
 "Па змаўчанні мы выкарыстоўваем ваш першасны электронны адрас для адпраўкі апавяшчэнняў. Вы можаце змяніць свой электронны адрас у \n"
 "                   вашых <a href=\"%(profile_url)s\">наладках профілю</a>"
 
@@ -6547,11 +6798,11 @@ msgstr "Абнавіць налады апавяшчэнняў"
 
 #: invenio_vocabularies/config.py:68
 msgid "PIC"
-msgstr ""
+msgstr "РІК"
 
 #: invenio_vocabularies/config.py:69
 msgid "EDMO"
-msgstr ""
+msgstr "ЭДМА"
 
 #: invenio_vocabularies/administration/views/vocabularies.py:38
 #: invenio_vocabularies/config.py:179
@@ -6560,94 +6811,95 @@ msgstr "Колькасць запісаў"
 
 #: invenio_vocabularies/jobs.py:30
 msgid "Process ROR affiliations"
-msgstr ""
+msgstr "Працэс прыналежнасці ROR"
 
 #: invenio_vocabularies/jobs.py:31
 msgid "Load ROR affiliations"
-msgstr ""
+msgstr "Загрузіць прыналежнасці ROR"
 
 #: invenio_vocabularies/jobs.py:68
 msgid "Process ROR funders"
-msgstr ""
+msgstr "Апрацуйце фундатараў ROR"
 
 #: invenio_vocabularies/jobs.py:69
 msgid "Load ROR funders"
-msgstr ""
+msgstr "Загрузіць фундатараў ROR"
 
 #: invenio_vocabularies/jobs.py:106
 msgid "Import awards from OpenAIRE"
-msgstr ""
+msgstr "Імпартаваць узнагароды з OpenAIRE"
 
 #: invenio_vocabularies/jobs.py:107
 msgid "Import Awards OpenAIRE"
-msgstr ""
+msgstr "Імпартныя ўзнагароды OpenAIRE"
 
 #: invenio_vocabularies/jobs.py:141
 msgid "Update awards from CORDIS"
-msgstr ""
+msgstr "Абнаўленне ўзнагарод ад CORDIS"
 
 #: invenio_vocabularies/jobs.py:142
 msgid "Update Awards CORDIS"
-msgstr ""
+msgstr "Абнаўленне ўзнагарод CORDIS"
 
 #: invenio_vocabularies/jobs.py:169 invenio_vocabularies/jobs.py:170
 msgid "Import ORCID data"
-msgstr ""
+msgstr "Імпарт дадзеных ORCID"
 
 #: invenio_vocabularies/administration/views/vocabularies.py:21
 #: invenio_vocabularies/administration/views/vocabularies.py:24
 msgid "Vocabulary Types"
-msgstr ""
+msgstr "Тыпы лексікі"
 
 #: invenio_vocabularies/contrib/affiliations/schema.py:47
 #: invenio_vocabularies/contrib/awards/schema.py:69
 #: invenio_vocabularies/contrib/funders/schema.py:60
 msgid "PID cannot be blank."
-msgstr ""
+msgstr "Поле PID не можа быць пустым."
 
 #: invenio_vocabularies/contrib/awards/config.py:49
 msgid "Funders"
-msgstr ""
+msgstr "Фундатары"
 
 #: invenio_vocabularies/contrib/awards/datastreams.py:67
 #, python-brace-format
 msgid "Unknown OpenAIRE funder prefix {openaire_funder_prefix}"
-msgstr ""
+msgstr "Невядомы прэфікс фундатара OpenAIRE {openaire_funder_prefix}"
 
 #: invenio_vocabularies/contrib/awards/datastreams.py:108
 #, python-brace-format
 msgid "Missing title attribute for award {award_id}"
-msgstr ""
+msgstr "Адсутнічае атрыбут тытулу для ўзнагароды {award_id}"
 
 #: invenio_vocabularies/contrib/awards/datastreams.py:244
 #, python-brace-format
 msgid "No related legal basis programme found for project {project_id}"
 msgstr ""
+"Для праекта {project_id} не знойдзена адпаведная прававая базавая праграма"
 
 #: invenio_vocabularies/contrib/awards/schema.py:52
 msgid "Number cannot be blank."
-msgstr ""
+msgstr "Нумар не можа быць пустым."
 
 #: invenio_vocabularies/contrib/awards/schema.py:100
 msgid "An existing id or either number or title must be present."
-msgstr ""
+msgstr "Павінен прысутнічаць існуючы ідэнтыфікатар, нумар або назва."
 
 #: invenio_vocabularies/contrib/awards/schema.py:118
 msgid "At least award or funder should be present."
-msgstr ""
+msgstr "Павінна быць хаця б прэмія ці фундатар."
 
 #: invenio_vocabularies/contrib/common/ror/datastreams.py:147
 msgid "Id not found in ROR entry."
-msgstr ""
+msgstr "Ідэнтыфікатар не знойдзены ў запісе ROR."
 
 #: invenio_vocabularies/contrib/common/ror/datastreams.py:179
 msgid "Name with type ror_display not found in ROR entry."
-msgstr ""
+msgstr "Імя тыпу ror_display не знойдзена ў запісе ROR."
 
 #: invenio_vocabularies/contrib/funders/schema.py:73
 #: invenio_vocabularies/services/schema.py:120
 msgid "Missing PID."
-msgstr ""
+msgstr "Адсутнічае PID."
 
 #: invenio_vocabularies/contrib/names/schema.py:76
 msgid ""
@@ -6661,7 +6913,7 @@ msgstr "Дублюючыя афіліяцыі."
 #: invenio_vocabularies/records/models.py:84
 #, python-format
 msgid "No '%(banned_char)s' allowed in VocabularyScheme.id"
-msgstr ""
+msgstr "У VocabularyScheme.id не дапускаецца \"%(banned_char)s\"."
 
 #: invenio_vocabularies/services/components.py:29
 msgid "The vocabulary type does not exists."
@@ -6671,18 +6923,19 @@ msgstr "Слоўніка гэтага тыпу не існуе."
 #, python-brace-format
 msgid "An existing id or a free text {ftf_name} must be present."
 msgstr ""
+"Павінен прысутнічаць існуючы ідэнтыфікатар або свабодны тэкст {ftf_name}."
 
 #: invenio_vocabularies/services/custom_fields/subject.py:59
 msgid "The subjects related to the community"
-msgstr ""
+msgstr "Тэмы, звязаныя з супольнасцю"
 
 #: invenio_vocabularies/services/custom_fields/subject.py:60
 msgid "Search for a subject by name e.g. Psychology ..."
-msgstr ""
+msgstr "Пошук прадмета па назве, напрыклад. Псіхалогія ..."
 
 #: invenio_vocabularies/services/custom_fields/subject.py:62
 msgid "Search for subjects..."
-msgstr ""
+msgstr "Пошук прадметаў..."
 
 #: marshmallow_utils/fields/isolanguage.py:24
 msgid "Language must be a lower-cased 3-letter ISO 639-3 string."

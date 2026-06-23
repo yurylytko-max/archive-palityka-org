@@ -19,8 +19,11 @@ COPY ./invenio.cfg ${INVENIO_INSTANCE_PATH}
 COPY ./templates/ ${INVENIO_INSTANCE_PATH}/templates/
 COPY ./app_data/ ${INVENIO_INSTANCE_PATH}/app_data/
 COPY ./translations/ ${INVENIO_INSTANCE_PATH}/translations/
+# copy belarusian frontend translations into python sources
+COPY ./i18n-patch/site-packages/ /usr/local/lib/python3.9/site-packages/
 COPY ./ .
 
+RUN pybabel compile -d ${INVENIO_INSTANCE_PATH}/translations -l be -D messages --use-fuzzy
 RUN cp -r ./static/. ${INVENIO_INSTANCE_PATH}/static/ && \
     cp -r ./assets/. ${INVENIO_INSTANCE_PATH}/assets/ && \
     invenio collect --verbose  && \
