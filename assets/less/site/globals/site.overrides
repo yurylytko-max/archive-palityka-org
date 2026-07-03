@@ -1,0 +1,5 @@
+/* Prevent long words from overflowing */
+.header.theme-primary-text,
+h2.header.theme-primary-text {
+  overflow-wrap: anywhere;
+}
