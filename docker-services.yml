@@ -1,10 +1,6 @@
 services:
   app:
-    build:
-      context: ./
-      args:
-        - ENVIRONMENT=DEV
-    image: research-archive
+    image: ${APP_IMAGE:-ghcr.io/yurylytko-max/research-archive-app:latest}
     restart: "unless-stopped"
     env_file:
       - .env
@@ -20,8 +16,7 @@ services:
       - "INVENIO_WSGI_PROXIES=2"
       - "INVENIO_RATELIMIT_STORAGE_URL=redis://cache:6379/3"
   frontend:
-    build: ./docker/nginx/
-    image: research-archive-frontend
+    image: ${FRONTEND_IMAGE:-ghcr.io/yurylytko-max/research-archive-frontend:latest}
     restart: "unless-stopped"
     env_file:
       - .env
@@ -29,7 +24,7 @@ services:
       - "${FRONTEND_HTTP_PORT:-80}:80"
       - "${FRONTEND_HTTPS_PORT:-443}:443"
   cache:
-    image: redis:7
+    image: redis:7.4.8
     restart: "unless-stopped"
     read_only: true
     env_file:
@@ -46,7 +41,7 @@ services:
     ports:
       - "${DOCKER_SERVICES_IP_BIND:-127.0.0.1}:5432:5432"
   mq:
-    image: rabbitmq:3-management
+    image: rabbitmq:3.13.7-management
     restart: "unless-stopped"
     env_file:
       - .env
