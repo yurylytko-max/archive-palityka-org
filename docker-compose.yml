@@ -72,7 +72,6 @@ services:
       file: docker-services.yml
       service: app
     command: ["celery -A invenio_app.celery worker --beat --loglevel=INFO"]
-    image: research-archive:latest
     depends_on:
       search:
         condition: service_started
@@ -89,7 +88,6 @@ services:
       file: docker-services.yml
       service: app
     command: ["celery -A invenio_app.celery beat --scheduler invenio_jobs.services.scheduler:RunScheduler --loglevel=INFO"]
-    image: research-archive:latest
     depends_on:
       mq:
         condition: service_started
