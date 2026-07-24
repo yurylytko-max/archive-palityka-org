@@ -1,0 +1,7 @@
+PATH=/usr/local/bin:/usr/bin:/bin
+
+# Secrets and DB backup, daily 02:30
+30 2 * * * /home/deploy/backup.sh >> /home/deploy/logs/backup.log 2>&1
+
+# Certbot renewal check, weekly Monday 03:00
+0 3 * * 1 cd /home/deploy/archive && docker compose run --rm --entrypoint certbot certbot renew --dns-cloudflare --dns-cloudflare-credentials /etc/letsencrypt/cloudflare.ini --quiet && docker compose exec frontend nginx -s reload >> /home/deploy/logs/certbot.log 2>&1
