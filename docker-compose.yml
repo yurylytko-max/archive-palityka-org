@@ -37,9 +37,18 @@ services:
       service: frontend
     volumes:
       - static_data:/opt/invenio/var/instance/static
+      - letsencrypt_certs:/etc/letsencrypt:ro
     depends_on:
       - web-ui
       - web-api
+  # certificates
+  certbot:
+    image: certbot/dns-cloudflare:latest
+    restart: "no"
+    entrypoint: "true"  # don't run anything by default; invoked manually / by cron
+    volumes:
+      - letsencrypt_certs:/etc/letsencrypt
+      - ./docker/nginx/secrets/cloudflare.ini:/etc/letsencrypt/cloudflare.ini:ro
   # UI Application
   web-ui:
     extends:
@@ -97,3 +106,4 @@ volumes:
   static_data:
   postgres_data:
   opensearch_data:
+  letsencrypt_certs:

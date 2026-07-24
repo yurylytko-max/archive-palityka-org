@@ -18,7 +18,7 @@ server {
   # the server directly (e.g. useful for debugging).
   listen 80 default_server; # IPv4
   listen [::]:80 default_server; # IPv6
-  server_name _;
+  server_name ${DOMAIN};
   return 301 https://$host$request_uri;
 }
 
@@ -26,17 +26,16 @@ server {
 server {
   listen 443 default_server ssl http2; # IPv4
   listen [::]:443 default_server ssl http2; # IPv6
-  server_name _;
+  server_name ${DOMAIN};
   charset utf-8;
   keepalive_timeout 5;
 
-  # TODO: remove when migrated to real domain
   # SSL configuration according to best practices from
   # https://mozilla.github.io/server-side-tls/ssl-config-generator/
   # The provided certificate (test.crt) and private key (test.key) is only for
   # testing and must never be used in production environment.
-  ssl_certificate /etc/ssl/certs/test.crt;
-  ssl_certificate_key /etc/ssl/private/test.key;
+  ssl_certificate ${SSL_CERT_PATH};
+  ssl_certificate_key ${SSL_KEY_PATH};
   ssl_session_timeout 1d;
   ssl_session_cache shared:SSL:50m;
   ssl_session_tickets off;
