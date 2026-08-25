@@ -2,10 +2,8 @@
 
 ## Заметки по UX
 
-* переключатель языка находится в самом низу страницы в футере, не в настройках
 * по умолчанию комьюнити создаются с политикой "публикации только через ревью" - стоит отключать сразу же в настройках комьюнити
 * надо отключать емаил-рассылку глобально перед массовым импортом записей. делается через .env, INVENIO_MAIL_SUPPRESS_SEND=True. eмаил-уведомления включены у всех пользователей по умолчанию. новая публикация в пользовательском комьюнити = уведомление
-* по умолчанию все пользователи создаются СКРЫТЫМИ, чтобы админы смогли добавлять людей в комьюнити, надо после регистрации зайти к себе в настройки профиля и сделать себя видимым
 
 ## Repo overview
 
@@ -40,6 +38,8 @@ the [InvenioRDM Documentation](https://inveniordm.docs.cern.ch/).
 
 ## Fresh setup
 
+последовательность команд, которые нужны для установки минимальной рабочей версии
+
 ```
 # git clone repo ...
 
@@ -61,7 +61,7 @@ docker compose exec web-api invenio rdm fixtures
 docker compose exec web-api invenio users create <admin@gmail.com> --password <password> --active -c
 docker compose exec web-api invenio roles add <admin@gmail.com> admin
 
-docker compose exec web-api invenio files location r2default s3://archive-ubuntu --default
+docker compose exec web-api invenio files location r2default s3://<bucketname> --default
 
 docker compose exec web-api invenio rdm-records rebuild-index
 docker compose exec web-api invenio rdm rebuild-all-indices
@@ -69,7 +69,9 @@ docker compose exec web-api invenio rdm rebuild-all-indices
 
 если поменялись исходники,
 ```
-docker compose up -d --build web-ui  web-api
+cd /home/deploy/archive
+docker compose pull
+docker compose up -d
 docker compose restart frontend
 ```
 
@@ -83,3 +85,27 @@ docker compose restart frontend
 ```
 docker compose restart frontend
 ```
+
+удаление демо-данных
+```
+docker compose exec -it db psql -U research-archive
+
+truncate tables:
+    affiliation_metadata
+    funder_metadata
+    name_metadata
+    subject_metadata
+```
+
+пересбор индексов после изменения базы вручную
+```
+invenio index destroy --yes-i-know
+invenio index init
+invenio rdm-records rebuild-index
+invenio communities rebuild-index
+invenio rdm rebuild-all-indices
+```
+
+## известные проблемы
+
+Статические файлы из static/ не попадают в контейнер. Вероятно из-за вольюма для статики и некорректного Dockerfile. Файлы надо копировать после монтирования вольюма, а не до
