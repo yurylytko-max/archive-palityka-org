@@ -15,5 +15,4 @@ export const overriddenComponents = {
   "InvenioAppRdm.Deposit.AccordionFieldFunding.container": () => null,
   "InvenioAppRdm.Deposit.AccordionFieldAlternateIdentifiers.container": () => null,
   "InvenioAppRdm.Deposit.AccordionFieldRelatedWorks.container": () => null,
-  "InvenioAppRdm.Deposit.AccordionFieldReferences.container": () => null,
 }
