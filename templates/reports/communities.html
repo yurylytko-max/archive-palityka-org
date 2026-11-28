@@ -1,0 +1,47 @@
+{%- extends config.BASE_TEMPLATE %}
+{%- block page_body %}
+<div class="ui container rel-mt-2">
+  <h1>Communities report</h1>
+  <p>Records in several communities are counted in each of them.</p>
+
+  <div style="overflow-x: auto;">
+    <table class="ui celled unstackable compact table" style="min-width: 700px;">
+      <thead>
+        <tr>
+          <th>Community</th>
+          <th class="right aligned">Publications</th>
+          {% for m in metrics %}
+            <th class="right aligned">{{ m.replace('_', ' ')|capitalize }}</th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+      {% for r in rows %}
+        <tr>
+          <td>
+            {% if r.slug %}<a href="/communities/{{ r.slug }}">{{ r.title }}</a>{% else %}{{ r.title }}{% endif %}
+          </td>
+          <td class="right aligned">{{ r.records }}</td>
+          {% for m in metrics %}
+            <td class="right aligned">
+              {{ '%.1f MB'|format(r[m] / 1e6) if m == 'data_volume' else r[m]|int }}
+            </td>
+          {% endfor %}
+        </tr>
+        {% for g in r.groups %}
+        <tr class="disabled">
+          <td>&nbsp;&nbsp;↳ {{ g.key }}</td>
+          <td class="right aligned">{{ g.records }}</td>
+          {% for m in metrics %}
+            <td class="right aligned">
+              {{ '%.1f MB'|format(g[m] / 1e6) if m == 'data_volume' else g[m]|int }}
+            </td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{%- endblock %}
